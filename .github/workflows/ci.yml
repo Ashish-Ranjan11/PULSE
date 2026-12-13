@@ -37,3 +37,14 @@ jobs:
             --sessions 10 \
             --count 600 \
             --output data/raw/ci_smoke.csv.gz
+
+      - name: Test temporal feature generation
+        run: |
+          python -m scripts.generate_dynamic_data \
+            --sessions 10 \
+            --count 600 \
+            --output data/raw/feature_smoke.csv.gz
+
+          python -m scripts.build_features \
+            --input data/raw/feature_smoke.csv.gz \
+            --output data/processed/feature_smoke.csv.gz

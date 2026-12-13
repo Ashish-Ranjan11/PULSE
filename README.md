@@ -108,3 +108,49 @@ The queue implementation is a simplified approximation,
 not a packet-accurate physical network emulator.
 
 Real-world validation remains necessary.
+
+## Stage 3: Causal Temporal Feature Engineering
+
+The packet-level simulator dataset is transformed into
+receiver-side temporal forecasting examples.
+
+### Configuration
+
+- 2-second historical observation window
+- 100 ms prediction interval
+- 500 ms future prediction horizon
+- 29 observable input features
+- Age of Information regression targets
+- Binary network degradation classification
+- Initial degradation threshold: 250 ms
+
+### Generate Features
+
+    python -m scripts.build_features
+
+### Exploratory Analysis
+
+    python -m scripts.analyze_features
+
+### Leakage Prevention
+
+Features are calculated only from packets that have
+arrived by the current prediction timestamp.
+
+Simulator-internal network states and future packet
+outcomes are excluded from model inputs.
+
+Train, validation and test sessions remain disjoint.
+
+### Evaluation Baseline
+
+A persistence forecasting baseline is used to establish
+initial classification and regression benchmarks.
+
+### Limitations
+
+One-way delay measurements assume synchronized clocks.
+Age of Information assumes an initial state at time zero.
+The future maximum AoI target is sampled every 100 ms.
+The degradation threshold is an experimental assumption.
+All current data is synthetic.
