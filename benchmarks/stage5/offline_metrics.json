@@ -1,0 +1,144 @@
+{
+  "fit_rows": 57960,
+  "validation_rows": 12420,
+  "prediction_metrics": {
+    "absolute_mae_ms": 37.88626914166989,
+    "advantage_mae_ms": 8.846644292685587,
+    "quantile_upper_coverage": 0.9168276972624799
+  },
+  "policies": {
+    "fixed_15": {
+      "decisions": 2070,
+      "mean_aoi_ms": 194.2463768115942,
+      "bandwidth_kbps": 34.04707246376811,
+      "mean_cost": 202.75814492753622,
+      "mean_regret": 12.587672356414378,
+      "p95_regret": 33.258666666666656,
+      "degraded_pct": 15.072463768115943,
+      "action_counts": {
+        "15": 2070
+      }
+    },
+    "fixed_20": {
+      "decisions": 2070,
+      "mean_aoi_ms": 186.4186795491143,
+      "bandwidth_kbps": 45.44,
+      "mean_cost": 197.77867954911432,
+      "mean_regret": 7.608206977992483,
+      "p95_regret": 21.16088888888889,
+      "degraded_pct": 14.68599033816425,
+      "action_counts": {
+        "20": 2070
+      }
+    },
+    "fixed_30": {
+      "decisions": 2070,
+      "mean_aoi_ms": 181.33440687063876,
+      "bandwidth_kbps": 68.16,
+      "mean_cost": 198.37440687063878,
+      "mean_regret": 8.203934299516908,
+      "p95_regret": 33.457777777777785,
+      "degraded_pct": 14.009661835748794,
+      "action_counts": {
+        "30": 2070
+      }
+    },
+    "fixed_45": {
+      "decisions": 2070,
+      "mean_aoi_ms": 177.22973698336014,
+      "bandwidth_kbps": 102.20707246376811,
+      "mean_cost": 202.78150509930217,
+      "mean_regret": 12.611032528180353,
+      "p95_regret": 34.768000000000015,
+      "degraded_pct": 15.36231884057971,
+      "action_counts": {
+        "45": 2070
+      }
+    },
+    "fixed_60": {
+      "decisions": 2070,
+      "mean_aoi_ms": 175.86741814278042,
+      "bandwidth_kbps": 136.32,
+      "mean_cost": 209.94741814278046,
+      "mean_regret": 19.77694557165861,
+      "p95_regret": 46.127999999999986,
+      "degraded_pct": 16.47342995169082,
+      "action_counts": {
+        "60": 2070
+      }
+    },
+    "fixed_90": {
+      "decisions": 2070,
+      "mean_aoi_ms": 174.63982823403114,
+      "bandwidth_kbps": 204.48,
+      "mean_cost": 225.75982823403112,
+      "mean_regret": 35.58935566290927,
+      "p95_regret": 74.94906666666647,
+      "degraded_pct": 16.81159420289855,
+      "action_counts": {
+        "90": 2070
+      }
+    },
+    "oracle": {
+      "decisions": 2070,
+      "mean_aoi_ms": 175.72571121846482,
+      "bandwidth_kbps": 57.779045410628015,
+      "mean_cost": 190.17047257112185,
+      "mean_regret": 0.0,
+      "p95_regret": 0.0,
+      "degraded_pct": 13.14009661835749,
+      "action_counts": {
+        "30": 832,
+        "20": 714,
+        "15": 349,
+        "45": 163,
+        "60": 11,
+        "90": 1
+      }
+    },
+    "pulse_absolute": {
+      "decisions": 2070,
+      "mean_aoi_ms": 181.84970477724102,
+      "bandwidth_kbps": 62.9903768115942,
+      "mean_cost": 197.59729898013956,
+      "mean_regret": 7.426826409017714,
+      "p95_regret": 31.123555555555537,
+      "degraded_pct": 14.154589371980677,
+      "action_counts": {
+        "30": 1700,
+        "15": 200,
+        "20": 170
+      }
+    },
+    "pulse_advantage": {
+      "decisions": 2070,
+      "mean_aoi_ms": 179.76757917337628,
+      "bandwidth_kbps": 58.21807922705314,
+      "mean_cost": 194.32209898013957,
+      "mean_regret": 4.151626409017714,
+      "p95_regret": 21.16088888888889,
+      "degraded_pct": 14.251207729468598,
+      "action_counts": {
+        "30": 1159,
+        "20": 640,
+        "15": 225,
+        "45": 46
+      }
+    },
+    "pulse_risk": {
+      "decisions": 2070,
+      "mean_aoi_ms": 179.47342995169083,
+      "bandwidth_kbps": 59.86884637681159,
+      "mean_cost": 194.44064154589373,
+      "mean_regret": 4.270168974771873,
+      "p95_regret": 21.16088888888889,
+      "degraded_pct": 14.251207729468598,
+      "action_counts": {
+        "30": 1094,
+        "20": 677,
+        "15": 178,
+        "45": 121
+      }
+    }
+  }
+}

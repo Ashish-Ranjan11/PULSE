@@ -1,0 +1,657 @@
+{
+  "features": [
+    "previous_rate",
+    "send_phase",
+    "feedback_age_ms",
+    "reported_aoi_ms",
+    "reported_silence_ms",
+    "w500_aoi_mean",
+    "w500_aoi_max",
+    "w500_aoi_change",
+    "w500_received",
+    "w500_stale",
+    "w2000_aoi_mean",
+    "w2000_aoi_max",
+    "w2000_aoi_change",
+    "w2000_received",
+    "w2000_stale",
+    "action_hz",
+    "wire_bytes",
+    "previous_wire_kbps"
+  ],
+  "wire_sizes": [
+    50,
+    63,
+    76,
+    89,
+    284
+  ],
+  "train_sessions": [
+    {
+      "seed": 3801603443,
+      "scenario": "iid",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 4213452319,
+      "scenario": "iid",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1636511425,
+      "scenario": "iid",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2776480009,
+      "scenario": "iid",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2695559428,
+      "scenario": "iid",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2198435169,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3642489767,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3144779785,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3075028727,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3477749670,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3484888046,
+      "scenario": "burst_loss",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2058538224,
+      "scenario": "burst_loss",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2121689244,
+      "scenario": "burst_loss",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3141165594,
+      "scenario": "burst_loss",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2395745582,
+      "scenario": "burst_loss",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2819935553,
+      "scenario": "combined",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1317609308,
+      "scenario": "combined",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 831696082,
+      "scenario": "combined",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 713191948,
+      "scenario": "combined",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1255458264,
+      "scenario": "combined",
+      "wire_bytes": 50,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3953614691,
+      "scenario": "iid",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2932961723,
+      "scenario": "iid",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 150175811,
+      "scenario": "iid",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3032626627,
+      "scenario": "iid",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3711724059,
+      "scenario": "iid",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1560585959,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3871487136,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2464255695,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3665366132,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3137139902,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3379433401,
+      "scenario": "burst_loss",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2254908579,
+      "scenario": "burst_loss",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3985640801,
+      "scenario": "burst_loss",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2425534234,
+      "scenario": "burst_loss",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2834836545,
+      "scenario": "burst_loss",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2024464179,
+      "scenario": "combined",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2279993592,
+      "scenario": "combined",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 209110185,
+      "scenario": "combined",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1313650240,
+      "scenario": "combined",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3370040847,
+      "scenario": "combined",
+      "wire_bytes": 63,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2223336635,
+      "scenario": "iid",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1763636593,
+      "scenario": "iid",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 486057290,
+      "scenario": "iid",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1137746306,
+      "scenario": "iid",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 67148823,
+      "scenario": "iid",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2409722813,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2848551055,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 461664559,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 313449422,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2519605358,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2939278591,
+      "scenario": "burst_loss",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1433774960,
+      "scenario": "burst_loss",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3422625586,
+      "scenario": "burst_loss",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1932997378,
+      "scenario": "burst_loss",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1619333871,
+      "scenario": "burst_loss",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3335499409,
+      "scenario": "combined",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3085725780,
+      "scenario": "combined",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3186782595,
+      "scenario": "combined",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2329617784,
+      "scenario": "combined",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2293202832,
+      "scenario": "combined",
+      "wire_bytes": 76,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2774464438,
+      "scenario": "iid",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3931977912,
+      "scenario": "iid",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1871258088,
+      "scenario": "iid",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 192098254,
+      "scenario": "iid",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1945828092,
+      "scenario": "iid",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2575130090,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2251455041,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3925890218,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1487331961,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2383183980,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 615198634,
+      "scenario": "burst_loss",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1881937732,
+      "scenario": "burst_loss",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 500857770,
+      "scenario": "burst_loss",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1521168206,
+      "scenario": "burst_loss",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1874266398,
+      "scenario": "burst_loss",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1255826659,
+      "scenario": "combined",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2521675896,
+      "scenario": "combined",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1792589156,
+      "scenario": "combined",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 4049361133,
+      "scenario": "combined",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 645317523,
+      "scenario": "combined",
+      "wire_bytes": 89,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3226501235,
+      "scenario": "iid",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1178099272,
+      "scenario": "iid",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1490296458,
+      "scenario": "iid",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1247053256,
+      "scenario": "iid",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1248753322,
+      "scenario": "iid",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 896072017,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2692310671,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1224935742,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1455988929,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 129740232,
+      "scenario": "capacity_collapse",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 495405442,
+      "scenario": "burst_loss",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3661094531,
+      "scenario": "burst_loss",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1223712929,
+      "scenario": "burst_loss",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3045008547,
+      "scenario": "burst_loss",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 2242376573,
+      "scenario": "burst_loss",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 1811250345,
+      "scenario": "combined",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3535226779,
+      "scenario": "combined",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 3673254190,
+      "scenario": "combined",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 4264136414,
+      "scenario": "combined",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    },
+    {
+      "seed": 4149580676,
+      "scenario": "combined",
+      "wire_bytes": 284,
+      "checkpoints": 115
+    }
+  ],
+  "training_rows": 69000,
+  "seconds": 60,
+  "seed": 6402715,
+  "rounds_requested": 240,
+  "tuning_seeds": [
+    3959402950,
+    493089766,
+    921055227,
+    3959395967
+  ],
+  "development_seeds": [
+    4185423537,
+    4239726561,
+    622444071,
+    430948005,
+    4274294190,
+    916385938,
+    3025814006,
+    823837574,
+    4110063629,
+    193062529,
+    237911683,
+    3060574463
+  ],
+  "target": "AoI advantage relative to 20 Hz",
+  "rounds_completed": 240
+}

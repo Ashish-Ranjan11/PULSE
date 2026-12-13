@@ -1,0 +1,1513 @@
+{
+  "sessions_per_scenario": 24,
+  "seconds": 60,
+  "seeds": [
+    1218624883,
+    3353462068,
+    514066613,
+    899257474,
+    493392252,
+    902325386,
+    154726949,
+    291989546,
+    1788028980,
+    1462395450,
+    982153215,
+    819853634,
+    266688482,
+    4154037368,
+    3276726065,
+    2543276323,
+    417103020,
+    3621480485,
+    283475949,
+    370671622,
+    3887196948,
+    846597240,
+    186754148,
+    1977358984
+  ],
+  "heuristic": {
+    "threshold": 100,
+    "hysteresis": 25,
+    "cost": 89.14026409017714
+  },
+  "heuristic_tuning": [
+    {
+      "threshold": 50,
+      "hysteresis": 0,
+      "cost": 93.42356199677938
+    },
+    {
+      "threshold": 50,
+      "hysteresis": 25,
+      "cost": 93.01119484702093
+    },
+    {
+      "threshold": 75,
+      "hysteresis": 0,
+      "cost": 89.32529468599034
+    },
+    {
+      "threshold": 75,
+      "hysteresis": 25,
+      "cost": 92.99527214170692
+    },
+    {
+      "threshold": 100,
+      "hysteresis": 0,
+      "cost": 89.32642834138488
+    },
+    {
+      "threshold": 100,
+      "hysteresis": 25,
+      "cost": 89.14026409017714
+    },
+    {
+      "threshold": 125,
+      "hysteresis": 0,
+      "cost": 89.33531723027376
+    },
+    {
+      "threshold": 125,
+      "hysteresis": 25,
+      "cost": 89.27788727858294
+    },
+    {
+      "threshold": 150,
+      "hysteresis": 0,
+      "cost": 89.37369404186796
+    },
+    {
+      "threshold": 150,
+      "hysteresis": 25,
+      "cost": 89.68188083735907
+    },
+    {
+      "threshold": 200,
+      "hysteresis": 0,
+      "cost": 90.4472270531401
+    },
+    {
+      "threshold": 200,
+      "hysteresis": 25,
+      "cost": 91.07108534621578
+    },
+    {
+      "threshold": 250,
+      "hysteresis": 0,
+      "cost": 92.37764895330112
+    },
+    {
+      "threshold": 250,
+      "hysteresis": 25,
+      "cost": 93.33292109500805
+    }
+  ],
+  "scenarios": {
+    "iid": {
+      "summary": {
+        "aimd": {
+          "mean_aoi_ms": 136.9790660225443,
+          "bandwidth_kbps": 177.12709565217392,
+          "cost": 181.26083993558777,
+          "aoi_violation_pct": 10.72463768115942,
+          "degraded_pct": 13.115942028985506,
+          "switches_per_min": 21.34782608695652,
+          "p95_aoi_ms": 838.8888888888889,
+          "p99_aoi_ms": 1516.6666666666665,
+          "decision_p95_ms": 0.004625
+        },
+        "fixed_15": {
+          "mean_aoi_ms": 93.20531400966183,
+          "bandwidth_kbps": 34.060243478260865,
+          "cost": 101.72037487922705,
+          "aoi_violation_pct": 2.456521739130435,
+          "degraded_pct": 7.2101449275362315,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 205.55555555555554,
+          "p99_aoi_ms": 372.22222222222223,
+          "decision_p95_ms": 0.0045
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 87.56521739130436,
+          "bandwidth_kbps": 45.44,
+          "cost": 98.92521739130434,
+          "aoi_violation_pct": 2.4782608695652173,
+          "degraded_pct": 7.2101449275362315,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 205.55555555555554,
+          "p99_aoi_ms": 305.55555555555554,
+          "decision_p95_ms": 0.004041
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 92.70289855072463,
+          "bandwidth_kbps": 68.16,
+          "cost": 109.74289855072463,
+          "aoi_violation_pct": 4.710144927536232,
+          "degraded_pct": 6.847826086956521,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 238.88888888888889,
+          "p99_aoi_ms": 839.2222222222296,
+          "decision_p95_ms": 0.004
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 162.09581320450886,
+          "bandwidth_kbps": 102.22024347826088,
+          "cost": 187.65087407407407,
+          "aoi_violation_pct": 12.550724637681158,
+          "degraded_pct": 14.528985507246375,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 1050.0,
+          "p99_aoi_ms": 1750.0,
+          "decision_p95_ms": 0.004083
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 182.50845410628017,
+          "bandwidth_kbps": 136.32,
+          "cost": 216.58845410628018,
+          "aoi_violation_pct": 13.050724637681158,
+          "degraded_pct": 14.56521739130435,
+          "switches_per_min": 0.0,
+          "p95_aoi_ms": 1288.888888888889,
+          "p99_aoi_ms": 1772.2222222222222,
+          "decision_p95_ms": 0.004
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 192.58293075684378,
+          "bandwidth_kbps": 204.48,
+          "cost": 243.7029307568438,
+          "aoi_violation_pct": 13.442028985507244,
+          "degraded_pct": 15.03623188405797,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 1350.0,
+          "p99_aoi_ms": 1783.3333333333333,
+          "decision_p95_ms": 0.004042
+        },
+        "oracle": {
+          "mean_aoi_ms": 71.47705314009661,
+          "bandwidth_kbps": 61.27320579710145,
+          "cost": 86.79535458937198,
+          "aoi_violation_pct": 1.2898550724637683,
+          "degraded_pct": 3.442028985507246,
+          "switches_per_min": 45.56521739130435,
+          "p95_aoi_ms": 172.22222222222223,
+          "p99_aoi_ms": 255.55555555555554,
+          "decision_p95_ms": 0.49109344999999993
+        },
+        "pulse_absolute": {
+          "mean_aoi_ms": 79.4074074074074,
+          "bandwidth_kbps": 63.413495652173914,
+          "cost": 95.2607813204509,
+          "aoi_violation_pct": 2.1086956521739126,
+          "degraded_pct": 5.833333333333333,
+          "switches_per_min": 18.086956521739133,
+          "p95_aoi_ms": 205.55555555555554,
+          "p99_aoi_ms": 338.88888888888886,
+          "decision_p95_ms": 0.158875
+        },
+        "pulse_advantage": {
+          "mean_aoi_ms": 75.98671497584542,
+          "bandwidth_kbps": 62.87513043478261,
+          "cost": 91.70549758454108,
+          "aoi_violation_pct": 2.130434782608696,
+          "degraded_pct": 5.579710144927536,
+          "switches_per_min": 14.695652173913045,
+          "p95_aoi_ms": 177.77777777777777,
+          "p99_aoi_ms": 305.55555555555554,
+          "decision_p95_ms": 0.12509554999999994
+        },
+        "pulse_full": {
+          "mean_aoi_ms": 75.93921095008052,
+          "bandwidth_kbps": 64.41449275362318,
+          "cost": 92.0428341384863,
+          "aoi_violation_pct": 2.072463768115942,
+          "degraded_pct": 5.434782608695652,
+          "switches_per_min": 10.73913043478261,
+          "p95_aoi_ms": 188.88888888888889,
+          "p99_aoi_ms": 305.55555555555554,
+          "decision_p95_ms": 0.22550209999999998
+        },
+        "pulse_risk_only": {
+          "mean_aoi_ms": 76.03985507246377,
+          "bandwidth_kbps": 62.89982608695652,
+          "cost": 91.7648115942029,
+          "aoi_violation_pct": 2.130434782608696,
+          "degraded_pct": 5.579710144927536,
+          "switches_per_min": 14.56521739130435,
+          "p95_aoi_ms": 177.77777777777777,
+          "p99_aoi_ms": 305.55555555555554,
+          "decision_p95_ms": 0.22516809999999998
+        },
+        "pulse_switch_only": {
+          "mean_aoi_ms": 75.92914653784219,
+          "bandwidth_kbps": 64.48528695652173,
+          "cost": 92.05046827697261,
+          "aoi_violation_pct": 2.1449275362318843,
+          "degraded_pct": 5.507246376811594,
+          "switches_per_min": 10.521739130434783,
+          "p95_aoi_ms": 188.88888888888889,
+          "p99_aoi_ms": 305.55555555555554,
+          "decision_p95_ms": 0.12717854999999995
+        },
+        "reactive": {
+          "mean_aoi_ms": 93.67512077294685,
+          "bandwidth_kbps": 124.86944927536233,
+          "cost": 124.89248309178744,
+          "aoi_violation_pct": 8.391304347826086,
+          "degraded_pct": 11.159420289855072,
+          "switches_per_min": 12.695652173913045,
+          "p95_aoi_ms": 388.88888888888886,
+          "p99_aoi_ms": 755.5555555555555,
+          "decision_p95_ms": 0.004083
+        },
+        "tuned_heuristic": {
+          "mean_aoi_ms": 77.5036231884058,
+          "bandwidth_kbps": 64.36510144927537,
+          "cost": 93.59489855072464,
+          "aoi_violation_pct": 2.3260869565217392,
+          "degraded_pct": 6.159420289855073,
+          "switches_per_min": 9.304347826086957,
+          "p95_aoi_ms": 205.55555555555554,
+          "p99_aoi_ms": 305.55555555555554,
+          "decision_p95_ms": 0.004208
+        }
+      },
+      "comparisons": {
+        "pulse_absolute": {
+          "fixed_20": {
+            "mean_cost_reduction": 3.664436070853462,
+            "relative_cost_reduction_pct": 3.704248691573329,
+            "ci95_lower": 2.1405889371980704,
+            "ci95_upper": 5.565475764895325
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 14.482117230273749,
+            "relative_cost_reduction_pct": 13.196404889542736,
+            "ci95_lower": 2.0094710466988737,
+            "ci95_upper": 32.297966779388084
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": -1.6658827697262506,
+            "relative_cost_reduction_pct": -1.7798862924386953,
+            "ci95_lower": -2.984581449275364,
+            "ci95_upper": 0.2950931078904943
+          },
+          "reactive": {
+            "mean_cost_reduction": 29.631701771336555,
+            "relative_cost_reduction_pct": 23.72576878750924,
+            "ci95_lower": 23.320031046698873,
+            "ci95_upper": 36.93144790660225
+          },
+          "aimd": {
+            "mean_cost_reduction": 86.00005861513687,
+            "relative_cost_reduction_pct": 47.445470651960754,
+            "ci95_lower": 70.95179421900161,
+            "ci95_upper": 104.05545590982287
+          }
+        },
+        "pulse_advantage": {
+          "fixed_20": {
+            "mean_cost_reduction": 7.219719806763283,
+            "relative_cost_reduction_pct": 7.298159152084822,
+            "ci95_lower": 5.1926502576489515,
+            "ci95_upper": 10.111608148148143
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 18.03740096618357,
+            "relative_cost_reduction_pct": 16.436052996947627,
+            "ci95_lower": 5.016814460547499,
+            "ci95_upper": 35.82245621578099
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 1.8894009661835707,
+            "relative_cost_reduction_pct": 2.0187008004069713,
+            "ci95_lower": 0.21836943639291057,
+            "ci95_upper": 4.6774086634460454
+          },
+          "reactive": {
+            "mean_cost_reduction": 33.18698550724637,
+            "relative_cost_reduction_pct": 26.57244430223731,
+            "ci95_lower": 26.022012624798702,
+            "ci95_upper": 41.646023268921084
+          },
+          "aimd": {
+            "mean_cost_reduction": 89.55534235104669,
+            "relative_cost_reduction_pct": 49.40688920059665,
+            "ci95_lower": 73.83503661835748,
+            "ci95_upper": 108.02041479871176
+          }
+        },
+        "pulse_risk_only": {
+          "fixed_20": {
+            "mean_cost_reduction": 7.160405797101447,
+            "relative_cost_reduction_pct": 7.238200719618389,
+            "ci95_lower": 5.177111980676327,
+            "ci95_upper": 9.967003768115935
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 17.978086956521732,
+            "relative_cost_reduction_pct": 16.38200484399637,
+            "ci95_lower": 4.993822979066021,
+            "ci95_upper": 35.678603719806745
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 1.830086956521735,
+            "relative_cost_reduction_pct": 1.9553276779608908,
+            "ci95_lower": 0.19335470209338887,
+            "ci95_upper": 4.557200853462149
+          },
+          "reactive": {
+            "mean_cost_reduction": 33.12767149758454,
+            "relative_cost_reduction_pct": 26.524952244914502,
+            "ci95_lower": 25.987776151368752,
+            "ci95_upper": 41.43340813204508
+          },
+          "aimd": {
+            "mean_cost_reduction": 89.49602834138487,
+            "relative_cost_reduction_pct": 49.374166186799016,
+            "ci95_lower": 73.79825774557165,
+            "ci95_upper": 107.95956869565217
+          }
+        },
+        "pulse_switch_only": {
+          "fixed_20": {
+            "mean_cost_reduction": 6.874749114331725,
+            "relative_cost_reduction_pct": 6.949440492142931,
+            "ci95_lower": 5.043639049919486,
+            "ci95_upper": 9.647595056360705
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 17.692430273752013,
+            "relative_cost_reduction_pct": 16.121708563743045,
+            "ci95_lower": 4.596536731078905,
+            "ci95_upper": 35.736837069243144
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 1.5444302737520126,
+            "relative_cost_reduction_pct": 1.6501222798110031,
+            "ci95_lower": -0.06910487922705358,
+            "ci95_upper": 4.304816312399359
+          },
+          "reactive": {
+            "mean_cost_reduction": 32.84201481481481,
+            "relative_cost_reduction_pct": 26.296230166773267,
+            "ci95_lower": 25.449287487922703,
+            "ci95_upper": 41.27888330112721
+          },
+          "aimd": {
+            "mean_cost_reduction": 89.21037165861514,
+            "relative_cost_reduction_pct": 49.21657192492137,
+            "ci95_lower": 73.34915718196459,
+            "ci95_upper": 107.78254238325282
+          }
+        },
+        "pulse_full": {
+          "fixed_20": {
+            "mean_cost_reduction": 6.8823832528180375,
+            "relative_cost_reduction_pct": 6.9571575724664605,
+            "ci95_lower": 4.988502270531404,
+            "ci95_upper": 9.714673961352657
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 17.700064412238323,
+            "relative_cost_reduction_pct": 16.12866494870018,
+            "ci95_lower": 4.5897048470209345,
+            "ci95_upper": 35.629277294685984
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 1.552064412238325,
+            "relative_cost_reduction_pct": 1.6582788552275305,
+            "ci95_lower": -0.10835660225442705,
+            "ci95_upper": 4.368683784219002
+          },
+          "reactive": {
+            "mean_cost_reduction": 32.84964895330113,
+            "relative_cost_reduction_pct": 26.302342735197985,
+            "ci95_lower": 25.493213236714972,
+            "ci95_upper": 41.291968115942026
+          },
+          "aimd": {
+            "mean_cost_reduction": 89.21800579710145,
+            "relative_cost_reduction_pct": 49.220783611510164,
+            "ci95_lower": 73.39136816425122,
+            "ci95_upper": 107.7106508373591
+          }
+        }
+      },
+      "ablation": {
+        "pulse_risk_only": {
+          "mean_cost_reduction": -0.05931400966183572,
+          "relative_cost_reduction_pct": -0.0646787937736836,
+          "ci95_lower": -0.156708132045087,
+          "ci95_upper": 0.0035780998389694694
+        },
+        "pulse_switch_only": {
+          "mean_cost_reduction": -0.34497069243155803,
+          "relative_cost_reduction_pct": -0.3761723141118535,
+          "ci95_lower": -0.9430022544283335,
+          "ci95_upper": 0.23224685990338537
+        },
+        "pulse_full": {
+          "mean_cost_reduction": -0.33733655394524575,
+          "relative_cost_reduction_pct": -0.3678476894302475,
+          "ci95_lower": -0.900807230273746,
+          "ci95_upper": 0.2400560225442814
+        }
+      }
+    },
+    "capacity_collapse": {
+      "summary": {
+        "aimd": {
+          "mean_aoi_ms": 241.83132045088564,
+          "bandwidth_kbps": 146.48473043478262,
+          "cost": 278.4525030595813,
+          "aoi_violation_pct": 21.065217391304348,
+          "degraded_pct": 26.050724637681157,
+          "switches_per_min": 46.391304347826086,
+          "p95_aoi_ms": 1283.3333333333333,
+          "p99_aoi_ms": 2116.722222222223,
+          "decision_p95_ms": 0.004875
+        },
+        "fixed_15": {
+          "mean_aoi_ms": 125.9830917874396,
+          "bandwidth_kbps": 34.060243478260865,
+          "cost": 134.49815265700482,
+          "aoi_violation_pct": 6.442028985507246,
+          "degraded_pct": 10.76086956521739,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 338.88888888888886,
+          "p99_aoi_ms": 1238.888888888889,
+          "decision_p95_ms": 0.00425
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 136.13768115942028,
+          "bandwidth_kbps": 45.44,
+          "cost": 147.4976811594203,
+          "aoi_violation_pct": 8.53623188405797,
+          "degraded_pct": 13.115942028985506,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 455.55555555555554,
+          "p99_aoi_ms": 1555.5555555555554,
+          "decision_p95_ms": 0.004042
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 181.69082125603862,
+          "bandwidth_kbps": 68.16,
+          "cost": 198.73082125603864,
+          "aoi_violation_pct": 13.32608695652174,
+          "degraded_pct": 16.159420289855074,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 1072.2222222222222,
+          "p99_aoi_ms": 1838.888888888889,
+          "decision_p95_ms": 0.004083
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 265.2455716586151,
+          "bandwidth_kbps": 102.22024347826088,
+          "cost": 290.8006325281803,
+          "aoi_violation_pct": 21.57246376811594,
+          "degraded_pct": 25.217391304347824,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 1438.888888888889,
+          "p99_aoi_ms": 2416.6666666666665,
+          "decision_p95_ms": 0.004086049999999989
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 304.35507246376807,
+          "bandwidth_kbps": 136.32,
+          "cost": 338.43507246376817,
+          "aoi_violation_pct": 24.340579710144926,
+          "degraded_pct": 27.862318840579707,
+          "switches_per_min": 0.0,
+          "p95_aoi_ms": 1572.2222222222222,
+          "p99_aoi_ms": 2572.3888888888923,
+          "decision_p95_ms": 0.004086049999999989
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 353.80917874396135,
+          "bandwidth_kbps": 204.48,
+          "cost": 404.9291787439613,
+          "aoi_violation_pct": 30.22463768115942,
+          "degraded_pct": 33.91304347826087,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 1694.4444444444443,
+          "p99_aoi_ms": 2661.2222222222244,
+          "decision_p95_ms": 0.004125
+        },
+        "oracle": {
+          "mean_aoi_ms": 108.39371980676327,
+          "bandwidth_kbps": 59.68939130434783,
+          "cost": 123.31606763285025,
+          "aoi_violation_pct": 5.644927536231884,
+          "degraded_pct": 7.971014492753624,
+          "switches_per_min": 45.782608695652165,
+          "p95_aoi_ms": 305.55555555555554,
+          "p99_aoi_ms": 1272.277777777779,
+          "decision_p95_ms": 0.50479405
+        },
+        "pulse_absolute": {
+          "mean_aoi_ms": 127.6557971014493,
+          "bandwidth_kbps": 61.70455652173913,
+          "cost": 143.08193623188404,
+          "aoi_violation_pct": 7.992753623188406,
+          "degraded_pct": 11.811594202898553,
+          "switches_per_min": 23.0,
+          "p95_aoi_ms": 472.22222222222223,
+          "p99_aoi_ms": 1477.7777777777778,
+          "decision_p95_ms": 0.15941605
+        },
+        "pulse_advantage": {
+          "mean_aoi_ms": 129.0414653784219,
+          "bandwidth_kbps": 62.01078260869565,
+          "cost": 144.5441610305958,
+          "aoi_violation_pct": 8.565217391304348,
+          "degraded_pct": 12.427536231884057,
+          "switches_per_min": 24.0,
+          "p95_aoi_ms": 505.55555555555554,
+          "p99_aoi_ms": 1489.0555555555593,
+          "decision_p95_ms": 0.12921104999999997
+        },
+        "pulse_full": {
+          "mean_aoi_ms": 128.86714975845408,
+          "bandwidth_kbps": 61.79346086956522,
+          "cost": 144.31551497584542,
+          "aoi_violation_pct": 8.855072463768115,
+          "degraded_pct": 12.93478260869565,
+          "switches_per_min": 17.521739130434785,
+          "p95_aoi_ms": 505.55555555555554,
+          "p99_aoi_ms": 1489.0555555555593,
+          "decision_p95_ms": 0.231292
+        },
+        "pulse_risk_only": {
+          "mean_aoi_ms": 129.49798711755233,
+          "bandwidth_kbps": 62.009136231884064,
+          "cost": 145.00027117552335,
+          "aoi_violation_pct": 8.731884057971014,
+          "degraded_pct": 12.753623188405797,
+          "switches_per_min": 24.1304347826087,
+          "p95_aoi_ms": 505.55555555555554,
+          "p99_aoi_ms": 1488.888888888889,
+          "decision_p95_ms": 0.23468364999999988
+        },
+        "pulse_switch_only": {
+          "mean_aoi_ms": 128.27777777777777,
+          "bandwidth_kbps": 62.29560579710145,
+          "cost": 143.85167922705315,
+          "aoi_violation_pct": 8.72463768115942,
+          "degraded_pct": 12.681159420289854,
+          "switches_per_min": 17.260869565217394,
+          "p95_aoi_ms": 505.55555555555554,
+          "p99_aoi_ms": 1505.5555555555554,
+          "decision_p95_ms": 0.12571009999999996
+        },
+        "reactive": {
+          "mean_aoi_ms": 197.3236714975845,
+          "bandwidth_kbps": 115.99547826086956,
+          "cost": 226.32254106280195,
+          "aoi_violation_pct": 18.289855072463766,
+          "degraded_pct": 22.971014492753625,
+          "switches_per_min": 19.043478260869566,
+          "p95_aoi_ms": 1022.2222222222222,
+          "p99_aoi_ms": 1988.888888888889,
+          "decision_p95_ms": 0.004167
+        },
+        "tuned_heuristic": {
+          "mean_aoi_ms": 135.05797101449275,
+          "bandwidth_kbps": 62.83397101449276,
+          "cost": 150.76646376811593,
+          "aoi_violation_pct": 9.391304347826088,
+          "degraded_pct": 13.623188405797102,
+          "switches_per_min": 12.347826086956522,
+          "p95_aoi_ms": 572.2222222222222,
+          "p99_aoi_ms": 1605.5555555555554,
+          "decision_p95_ms": 0.004209
+        }
+      },
+      "comparisons": {
+        "pulse_absolute": {
+          "fixed_20": {
+            "mean_cost_reduction": 4.415744927536231,
+            "relative_cost_reduction_pct": 2.993772439556897,
+            "ci95_lower": -0.06066260869564578,
+            "ci95_upper": 9.447525297906605
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 55.64888502415459,
+            "relative_cost_reduction_pct": 28.00214112357453,
+            "ci95_lower": 35.41206584541062,
+            "ci95_upper": 77.71281425120773
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 7.68452753623188,
+            "relative_cost_reduction_pct": 5.096974051239241,
+            "ci95_lower": 3.513177616747179,
+            "ci95_upper": 13.369839822866352
+          },
+          "reactive": {
+            "mean_cost_reduction": 83.24060483091789,
+            "relative_cost_reduction_pct": 36.77963513489342,
+            "ci95_lower": 69.78585512077296,
+            "ci95_upper": 96.86594322061191
+          },
+          "aimd": {
+            "mean_cost_reduction": 135.37056682769727,
+            "relative_cost_reduction_pct": 48.61531691770486,
+            "ci95_lower": 118.37609423510466,
+            "ci95_upper": 152.0426581642512
+          }
+        },
+        "pulse_advantage": {
+          "fixed_20": {
+            "mean_cost_reduction": 2.9535201288244797,
+            "relative_cost_reduction_pct": 2.0024180079361513,
+            "ci95_lower": -2.261542737520125,
+            "ci95_upper": 9.5384674879227
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 54.186660225442836,
+            "relative_cost_reduction_pct": 27.266359532440326,
+            "ci95_lower": 33.36522397745571,
+            "ci95_upper": 77.50657220611919
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 6.2223027375201285,
+            "relative_cost_reduction_pct": 4.127113273075269,
+            "ci95_lower": 0.3091305314009676,
+            "ci95_upper": 13.64169669887279
+          },
+          "reactive": {
+            "mean_cost_reduction": 81.77838003220613,
+            "relative_cost_reduction_pct": 36.13355507947993,
+            "ci95_lower": 67.40293066022545,
+            "ci95_upper": 96.03833521739129
+          },
+          "aimd": {
+            "mean_cost_reduction": 133.90834202898552,
+            "relative_cost_reduction_pct": 48.09019152553021,
+            "ci95_lower": 117.70964682769727,
+            "ci95_upper": 149.97364695652175
+          }
+        },
+        "pulse_risk_only": {
+          "fixed_20": {
+            "mean_cost_reduction": 2.4974099838969455,
+            "relative_cost_reduction_pct": 1.6931859296131329,
+            "ci95_lower": -2.682788776167468,
+            "ci95_upper": 8.719278325281802
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 53.730550080515286,
+            "relative_cost_reduction_pct": 27.036848004210935,
+            "ci95_lower": 32.953184283413826,
+            "ci95_upper": 77.01929190016104
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 5.766192592592596,
+            "relative_cost_reduction_pct": 3.824585686019141,
+            "ci95_lower": 0.09871149758455022,
+            "ci95_upper": 12.691304299516915
+          },
+          "reactive": {
+            "mean_cost_reduction": 81.32226988727858,
+            "relative_cost_reduction_pct": 35.932024050893176,
+            "ci95_lower": 67.15952995169083,
+            "ci95_upper": 95.50275441223832
+          },
+          "aimd": {
+            "mean_cost_reduction": 133.45223188405797,
+            "relative_cost_reduction_pct": 47.92638974967404,
+            "ci95_lower": 117.41308904991949,
+            "ci95_upper": 149.54168296296294
+          }
+        },
+        "pulse_switch_only": {
+          "fixed_20": {
+            "mean_cost_reduction": 3.6460019323671538,
+            "relative_cost_reduction_pct": 2.471904577554976,
+            "ci95_lower": -1.7625454267310796,
+            "ci95_upper": 10.362925378421913
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 54.87914202898551,
+            "relative_cost_reduction_pct": 27.614811674471433,
+            "ci95_lower": 34.318510016103055,
+            "ci95_upper": 77.81234581320452
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 6.9147845410628035,
+            "relative_cost_reduction_pct": 4.586420857955508,
+            "ci95_lower": 1.2272666505636085,
+            "ci95_upper": 14.220701352657011
+          },
+          "reactive": {
+            "mean_cost_reduction": 82.4708618357488,
+            "relative_cost_reduction_pct": 36.43952628336038,
+            "ci95_lower": 68.18244149758455,
+            "ci95_upper": 96.76633990338168
+          },
+          "aimd": {
+            "mean_cost_reduction": 134.60082383252816,
+            "relative_cost_reduction_pct": 48.33888090556228,
+            "ci95_lower": 118.93088723027374,
+            "ci95_upper": 150.47063771336553
+          }
+        },
+        "pulse_full": {
+          "fixed_20": {
+            "mean_cost_reduction": 3.182166183574886,
+            "relative_cost_reduction_pct": 2.1574347193536534,
+            "ci95_lower": -2.2172640740740643,
+            "ci95_upper": 9.983570837359103
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 54.41530628019325,
+            "relative_cost_reduction_pct": 27.381412674829264,
+            "ci95_lower": 33.837279388083736,
+            "ci95_upper": 77.26142739130434
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 6.450948792270535,
+            "relative_cost_reduction_pct": 4.2787690518445265,
+            "ci95_lower": 0.7445338647343035,
+            "ci95_upper": 13.86290679549115
+          },
+          "reactive": {
+            "mean_cost_reduction": 82.00702608695654,
+            "relative_cost_reduction_pct": 36.234581717691356,
+            "ci95_lower": 67.85890006441224,
+            "ci95_upper": 96.26024695652174
+          },
+          "aimd": {
+            "mean_cost_reduction": 134.13698808373593,
+            "relative_cost_reduction_pct": 48.172304651552814,
+            "ci95_lower": 118.33699098228662,
+            "ci95_upper": 149.9855341062802
+          }
+        }
+      },
+      "ablation": {
+        "pulse_risk_only": {
+          "mean_cost_reduction": -0.4561101449275344,
+          "relative_cost_reduction_pct": -0.3155507228209579,
+          "ci95_lower": -1.1614294041867916,
+          "ci95_upper": 0.3003630917874408
+        },
+        "pulse_switch_only": {
+          "mean_cost_reduction": 0.6924818035426737,
+          "relative_cost_reduction_pct": 0.4790797487807864,
+          "ci95_lower": -1.1121491626409041,
+          "ci95_upper": 2.285553590982285
+        },
+        "pulse_full": {
+          "mean_cost_reduction": 0.22864605475040634,
+          "relative_cost_reduction_pct": 0.1581842207392996,
+          "ci95_lower": -1.7092227536231843,
+          "ci95_upper": 2.044300660225462
+        }
+      }
+    },
+    "burst_loss": {
+      "summary": {
+        "aimd": {
+          "mean_aoi_ms": 141.13727858293075,
+          "bandwidth_kbps": 173.19060869565214,
+          "cost": 184.43493075684378,
+          "aoi_violation_pct": 11.514492753623188,
+          "degraded_pct": 16.3768115942029,
+          "switches_per_min": 26.913043478260875,
+          "p95_aoi_ms": 772.2222222222222,
+          "p99_aoi_ms": 1527.8333333333346,
+          "decision_p95_ms": 0.004791
+        },
+        "fixed_15": {
+          "mean_aoi_ms": 118.60144927536233,
+          "bandwidth_kbps": 34.060243478260865,
+          "cost": 127.11651014492755,
+          "aoi_violation_pct": 7.739130434782609,
+          "degraded_pct": 17.60869565217391,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 372.22222222222223,
+          "p99_aoi_ms": 738.8888888888889,
+          "decision_p95_ms": 0.00425
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 108.39855072463767,
+          "bandwidth_kbps": 45.44,
+          "cost": 119.75855072463769,
+          "aoi_violation_pct": 7.3768115942028984,
+          "degraded_pct": 17.499999999999996,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 305.55555555555554,
+          "p99_aoi_ms": 655.5555555555555,
+          "decision_p95_ms": 0.004042
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 110.32367149758454,
+          "bandwidth_kbps": 68.16,
+          "cost": 127.36367149758455,
+          "aoi_violation_pct": 8.17391304347826,
+          "degraded_pct": 15.181159420289854,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 372.22222222222223,
+          "p99_aoi_ms": 905.5555555555555,
+          "decision_p95_ms": 0.004083
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 175.18438003220612,
+          "bandwidth_kbps": 102.22024347826088,
+          "cost": 200.73944090177133,
+          "aoi_violation_pct": 14.688405797101447,
+          "degraded_pct": 20.398550724637683,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 1072.2222222222222,
+          "p99_aoi_ms": 1761.111111111111,
+          "decision_p95_ms": 0.004083
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 193.78381642512076,
+          "bandwidth_kbps": 136.32,
+          "cost": 227.86381642512075,
+          "aoi_violation_pct": 14.782608695652174,
+          "degraded_pct": 19.782608695652172,
+          "switches_per_min": 0.0,
+          "p95_aoi_ms": 1288.888888888889,
+          "p99_aoi_ms": 1788.888888888889,
+          "decision_p95_ms": 0.004084
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 201.06280193236714,
+          "bandwidth_kbps": 204.48,
+          "cost": 252.18280193236714,
+          "aoi_violation_pct": 14.23913043478261,
+          "degraded_pct": 17.753623188405797,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 1361.111111111111,
+          "p99_aoi_ms": 1794.4444444444443,
+          "decision_p95_ms": 0.004041
+        },
+        "oracle": {
+          "mean_aoi_ms": 79.3071658615137,
+          "bandwidth_kbps": 66.85771594202897,
+          "cost": 96.02159484702095,
+          "aoi_violation_pct": 2.5579710144927534,
+          "degraded_pct": 7.137681159420289,
+          "switches_per_min": 57.56521739130435,
+          "p95_aoi_ms": 205.55555555555554,
+          "p99_aoi_ms": 355.61111111111234,
+          "decision_p95_ms": 0.48675625
+        },
+        "pulse_absolute": {
+          "mean_aoi_ms": 101.33293075684382,
+          "bandwidth_kbps": 61.01143188405797,
+          "cost": 116.5857887278583,
+          "aoi_violation_pct": 6.3768115942028984,
+          "degraded_pct": 15.217391304347826,
+          "switches_per_min": 29.52173913043478,
+          "p95_aoi_ms": 288.88888888888886,
+          "p99_aoi_ms": 672.2222222222222,
+          "decision_p95_ms": 0.155541
+        },
+        "pulse_advantage": {
+          "mean_aoi_ms": 95.91948470209338,
+          "bandwidth_kbps": 61.80169275362319,
+          "cost": 111.36990789049919,
+          "aoi_violation_pct": 6.057971014492753,
+          "degraded_pct": 14.601449275362318,
+          "switches_per_min": 26.82608695652174,
+          "p95_aoi_ms": 272.22222222222223,
+          "p99_aoi_ms": 622.277777777779,
+          "decision_p95_ms": 0.124167
+        },
+        "pulse_full": {
+          "mean_aoi_ms": 96.03864734299516,
+          "bandwidth_kbps": 61.03612753623188,
+          "cost": 111.29767922705314,
+          "aoi_violation_pct": 6.079710144927536,
+          "degraded_pct": 14.275362318840578,
+          "switches_per_min": 21.695652173913043,
+          "p95_aoi_ms": 272.22222222222223,
+          "p99_aoi_ms": 605.5555555555555,
+          "decision_p95_ms": 0.24000209999999997
+        },
+        "pulse_risk_only": {
+          "mean_aoi_ms": 95.22423510466989,
+          "bandwidth_kbps": 62.33347246376812,
+          "cost": 110.80760322061191,
+          "aoi_violation_pct": 6.007246376811594,
+          "degraded_pct": 14.528985507246375,
+          "switches_per_min": 25.65217391304348,
+          "p95_aoi_ms": 272.22222222222223,
+          "p99_aoi_ms": 588.8888888888889,
+          "decision_p95_ms": 0.23233929999999997
+        },
+        "pulse_switch_only": {
+          "mean_aoi_ms": 96.44685990338165,
+          "bandwidth_kbps": 60.90441739130435,
+          "cost": 111.67296425120774,
+          "aoi_violation_pct": 6.13768115942029,
+          "degraded_pct": 14.275362318840578,
+          "switches_per_min": 22.217391304347828,
+          "p95_aoi_ms": 272.22222222222223,
+          "p99_aoi_ms": 638.8888888888889,
+          "decision_p95_ms": 0.12916909999999998
+        },
+        "reactive": {
+          "mean_aoi_ms": 107.27536231884058,
+          "bandwidth_kbps": 121.1239420289855,
+          "cost": 137.55634782608695,
+          "aoi_violation_pct": 10.608695652173912,
+          "degraded_pct": 17.42753623188406,
+          "switches_per_min": 21.782608695652176,
+          "p95_aoi_ms": 438.88888888888886,
+          "p99_aoi_ms": 805.5555555555555,
+          "decision_p95_ms": 0.004125
+        },
+        "tuned_heuristic": {
+          "mean_aoi_ms": 97.89130434782608,
+          "bandwidth_kbps": 62.76811594202898,
+          "cost": 113.58333333333333,
+          "aoi_violation_pct": 6.398550724637681,
+          "degraded_pct": 15.144927536231883,
+          "switches_per_min": 18.608695652173918,
+          "p95_aoi_ms": 272.22222222222223,
+          "p99_aoi_ms": 655.5555555555555,
+          "decision_p95_ms": 0.00425
+        }
+      },
+      "comparisons": {
+        "pulse_absolute": {
+          "fixed_20": {
+            "mean_cost_reduction": 3.172761996779389,
+            "relative_cost_reduction_pct": 2.649298924863044,
+            "ci95_lower": 0.1979534621578081,
+            "ci95_upper": 6.166518631239931
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 10.777882769726245,
+            "relative_cost_reduction_pct": 8.462289633296766,
+            "ci95_lower": -2.012500692431564,
+            "ci95_upper": 28.091009710144917
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": -3.002455394524963,
+            "relative_cost_reduction_pct": -2.643394331203196,
+            "ci95_lower": -6.162690660225443,
+            "ci95_upper": 0.22374706924315238
+          },
+          "reactive": {
+            "mean_cost_reduction": 20.970559098228662,
+            "relative_cost_reduction_pct": 15.245068242682501,
+            "ci95_lower": 13.582421111111113,
+            "ci95_upper": 28.636129243156198
+          },
+          "aimd": {
+            "mean_cost_reduction": 67.84914202898551,
+            "relative_cost_reduction_pct": 36.787576925130736,
+            "ci95_lower": 52.19126818035427,
+            "ci95_upper": 85.38150167471817
+          }
+        },
+        "pulse_advantage": {
+          "fixed_20": {
+            "mean_cost_reduction": 8.388642834138485,
+            "relative_cost_reduction_pct": 7.004629551193046,
+            "ci95_lower": 5.84223078904992,
+            "ci95_upper": 11.195161352657001
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 15.993763607085342,
+            "relative_cost_reduction_pct": 12.557555399452083,
+            "ci95_lower": 3.540678840579706,
+            "ci95_upper": 33.89957151368758
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 2.2134254428341333,
+            "relative_cost_reduction_pct": 1.9487237941312987,
+            "ci95_lower": -0.1653423349436477,
+            "ci95_upper": 5.141591723027374
+          },
+          "reactive": {
+            "mean_cost_reduction": 26.18643993558776,
+            "relative_cost_reduction_pct": 19.036882230033747,
+            "ci95_lower": 19.339459033816418,
+            "ci95_upper": 34.21827814814815
+          },
+          "aimd": {
+            "mean_cost_reduction": 73.06502286634459,
+            "relative_cost_reduction_pct": 39.61560999671608,
+            "ci95_lower": 57.896714830917865,
+            "ci95_upper": 89.9055581642512
+          }
+        },
+        "pulse_risk_only": {
+          "fixed_20": {
+            "mean_cost_reduction": 8.950947504025764,
+            "relative_cost_reduction_pct": 7.474161510693953,
+            "ci95_lower": 6.376310869565219,
+            "ci95_upper": 11.815992576489528
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 16.55606827697262,
+            "relative_cost_reduction_pct": 12.999050735818814,
+            "ci95_lower": 4.139954734299516,
+            "ci95_upper": 34.40484763285023
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 2.7757301127214133,
+            "relative_cost_reduction_pct": 2.4437829312294177,
+            "ci95_lower": 0.3762271980676273,
+            "ci95_upper": 5.687312286634458
+          },
+          "reactive": {
+            "mean_cost_reduction": 26.748744605475036,
+            "relative_cost_reduction_pct": 19.445663561301863,
+            "ci95_lower": 19.732488534621584,
+            "ci95_upper": 34.94708103059581
+          },
+          "aimd": {
+            "mean_cost_reduction": 73.62732753623187,
+            "relative_cost_reduction_pct": 39.92048970013226,
+            "ci95_lower": 58.463994331723015,
+            "ci95_upper": 90.60824315619968
+          }
+        },
+        "pulse_switch_only": {
+          "fixed_20": {
+            "mean_cost_reduction": 8.08558647342995,
+            "relative_cost_reduction_pct": 6.751573415430886,
+            "ci95_lower": 5.411051111111109,
+            "ci95_upper": 11.188798953301122
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 15.690707246376808,
+            "relative_cost_reduction_pct": 12.319609714355936,
+            "ci95_lower": 2.825923848631238,
+            "ci95_upper": 33.66852359098228
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 1.9103690821255999,
+            "relative_cost_reduction_pct": 1.6819096834561407,
+            "ci95_lower": -0.3515287439613576,
+            "ci95_upper": 5.064182093397747
+          },
+          "reactive": {
+            "mean_cost_reduction": 25.88338357487923,
+            "relative_cost_reduction_pct": 18.816567889403185,
+            "ci95_lower": 18.976836199677937,
+            "ci95_upper": 34.18924304347826
+          },
+          "aimd": {
+            "mean_cost_reduction": 72.76196650563607,
+            "relative_cost_reduction_pct": 39.4512938558067,
+            "ci95_lower": 57.46713988727857,
+            "ci95_upper": 90.62867718196456
+          }
+        },
+        "pulse_full": {
+          "fixed_20": {
+            "mean_cost_reduction": 8.460871497584543,
+            "relative_cost_reduction_pct": 7.064941456279585,
+            "ci95_lower": 5.6829264734299585,
+            "ci95_upper": 11.511105523349434
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 16.065992270531403,
+            "relative_cost_reduction_pct": 12.614265968954966,
+            "ci95_lower": 3.226523172302745,
+            "ci95_upper": 33.78963919484702
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 2.2856541062801927,
+            "relative_cost_reduction_pct": 2.012314693716971,
+            "ci95_lower": -0.033146618357484774,
+            "ci95_upper": 5.479762640901771
+          },
+          "reactive": {
+            "mean_cost_reduction": 26.258668599033822,
+            "relative_cost_reduction_pct": 19.089390649010806,
+            "ci95_lower": 19.1663969726248,
+            "ci95_upper": 34.41729982286635
+          },
+          "aimd": {
+            "mean_cost_reduction": 73.13725152979066,
+            "relative_cost_reduction_pct": 39.65477213544418,
+            "ci95_lower": 57.87832475040258,
+            "ci95_upper": 90.95646987117551
+          }
+        }
+      },
+      "ablation": {
+        "pulse_risk_only": {
+          "mean_cost_reduction": 0.5623046698872797,
+          "relative_cost_reduction_pct": 0.5048982086257513,
+          "ci95_lower": 0.020304251207732375,
+          "ci95_upper": 1.154784653784222
+        },
+        "pulse_switch_only": {
+          "mean_cost_reduction": -0.30305636070853365,
+          "relative_cost_reduction_pct": -0.272116917800187,
+          "ci95_lower": -1.796009436392914,
+          "ci95_upper": 1.224423752012885
+        },
+        "pulse_full": {
+          "mean_cost_reduction": 0.07222866344605923,
+          "relative_cost_reduction_pct": 0.06485473932247093,
+          "ci95_lower": -1.4683889371980605,
+          "ci95_upper": 1.5348595491143344
+        }
+      }
+    },
+    "combined": {
+      "summary": {
+        "aimd": {
+          "mean_aoi_ms": 261.3023349436393,
+          "bandwidth_kbps": 141.49950144927536,
+          "cost": 296.6772103059581,
+          "aoi_violation_pct": 22.355072463768114,
+          "degraded_pct": 29.782608695652176,
+          "switches_per_min": 51.913043478260875,
+          "p95_aoi_ms": 1338.888888888889,
+          "p99_aoi_ms": 2105.5555555555557,
+          "decision_p95_ms": 0.004959
+        },
+        "fixed_15": {
+          "mean_aoi_ms": 166.0990338164251,
+          "bandwidth_kbps": 34.060243478260865,
+          "cost": 174.61409468599035,
+          "aoi_violation_pct": 12.971014492753625,
+          "degraded_pct": 22.78985507246377,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 605.5555555555555,
+          "p99_aoi_ms": 1305.5555555555554,
+          "decision_p95_ms": 0.004291049999999999
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 170.55072463768113,
+          "bandwidth_kbps": 45.44,
+          "cost": 181.91072463768114,
+          "aoi_violation_pct": 14.630434782608695,
+          "degraded_pct": 24.166666666666668,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 655.5555555555555,
+          "p99_aoi_ms": 1505.5555555555554,
+          "decision_p95_ms": 0.004167
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 210.40096618357487,
+          "bandwidth_kbps": 68.16,
+          "cost": 227.4409661835749,
+          "aoi_violation_pct": 17.891304347826086,
+          "degraded_pct": 25.217391304347824,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 1005.5555555555555,
+          "p99_aoi_ms": 1972.2222222222222,
+          "decision_p95_ms": 0.004166
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 292.23590982286635,
+          "bandwidth_kbps": 102.22024347826088,
+          "cost": 317.79097069243153,
+          "aoi_violation_pct": 25.22463768115942,
+          "degraded_pct": 32.13768115942029,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 1472.2222222222222,
+          "p99_aoi_ms": 2561.2222222222244,
+          "decision_p95_ms": 0.004166
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 331.45652173913044,
+          "bandwidth_kbps": 136.32,
+          "cost": 365.5365217391304,
+          "aoi_violation_pct": 27.384057971014496,
+          "degraded_pct": 33.768115942028984,
+          "switches_per_min": 0.0,
+          "p95_aoi_ms": 1622.2222222222222,
+          "p99_aoi_ms": 2622.222222222222,
+          "decision_p95_ms": 0.004042
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 377.40901771336553,
+          "bandwidth_kbps": 204.48,
+          "cost": 428.5290177133655,
+          "aoi_violation_pct": 32.405797101449274,
+          "degraded_pct": 38.55072463768116,
+          "switches_per_min": 1.0434782608695652,
+          "p95_aoi_ms": 1738.888888888889,
+          "p99_aoi_ms": 2683.333333333333,
+          "decision_p95_ms": 0.004083
+        },
+        "oracle": {
+          "mean_aoi_ms": 142.9694041867955,
+          "bandwidth_kbps": 61.05259130434783,
+          "cost": 158.23255201288245,
+          "aoi_violation_pct": 10.405797101449275,
+          "degraded_pct": 17.82608695652174,
+          "switches_per_min": 57.0,
+          "p95_aoi_ms": 527.7777777777777,
+          "p99_aoi_ms": 1438.888888888889,
+          "decision_p95_ms": 0.5142973000000001
+        },
+        "pulse_absolute": {
+          "mean_aoi_ms": 159.24235104669887,
+          "bandwidth_kbps": 57.52440579710145,
+          "cost": 173.62345249597422,
+          "aoi_violation_pct": 13.22463768115942,
+          "degraded_pct": 22.065217391304348,
+          "switches_per_min": 38.69565217391304,
+          "p95_aoi_ms": 622.2222222222222,
+          "p99_aoi_ms": 1377.7777777777778,
+          "decision_p95_ms": 0.15987704999999997
+        },
+        "pulse_advantage": {
+          "mean_aoi_ms": 161.32326892109504,
+          "bandwidth_kbps": 59.45560579710145,
+          "cost": 176.18717037037035,
+          "aoi_violation_pct": 13.739130434782608,
+          "degraded_pct": 22.42753623188406,
+          "switches_per_min": 32.65217391304348,
+          "p95_aoi_ms": 638.8888888888889,
+          "p99_aoi_ms": 1405.7777777777826,
+          "decision_p95_ms": 0.12741909999999998
+        },
+        "pulse_full": {
+          "mean_aoi_ms": 160.8985507246377,
+          "bandwidth_kbps": 58.68510144927536,
+          "cost": 175.56982608695657,
+          "aoi_violation_pct": 13.623188405797102,
+          "degraded_pct": 22.318840579710145,
+          "switches_per_min": 27.782608695652176,
+          "p95_aoi_ms": 638.8888888888889,
+          "p99_aoi_ms": 1438.888888888889,
+          "decision_p95_ms": 0.24483719999999998
+        },
+        "pulse_risk_only": {
+          "mean_aoi_ms": 161.75603864734302,
+          "bandwidth_kbps": 59.31895652173913,
+          "cost": 176.5857777777778,
+          "aoi_violation_pct": 13.73913043478261,
+          "degraded_pct": 22.391304347826082,
+          "switches_per_min": 31.956521739130437,
+          "p95_aoi_ms": 655.5555555555555,
+          "p99_aoi_ms": 1427.8888888888914,
+          "decision_p95_ms": 0.23637919999999998
+        },
+        "pulse_switch_only": {
+          "mean_aoi_ms": 160.68961352657004,
+          "bandwidth_kbps": 58.950168115942034,
+          "cost": 175.42715555555557,
+          "aoi_violation_pct": 13.514492753623188,
+          "degraded_pct": 22.028985507246375,
+          "switches_per_min": 28.17391304347826,
+          "p95_aoi_ms": 638.8888888888889,
+          "p99_aoi_ms": 1455.5555555555554,
+          "decision_p95_ms": 0.13730654999999992
+        },
+        "reactive": {
+          "mean_aoi_ms": 206.84661835748793,
+          "bandwidth_kbps": 109.83802898550725,
+          "cost": 234.30612560386473,
+          "aoi_violation_pct": 20.528985507246375,
+          "degraded_pct": 28.007246376811594,
+          "switches_per_min": 26.39130434782609,
+          "p95_aoi_ms": 955.5555555555555,
+          "p99_aoi_ms": 1772.2222222222222,
+          "decision_p95_ms": 0.004166
+        },
+        "tuned_heuristic": {
+          "mean_aoi_ms": 166.4903381642512,
+          "bandwidth_kbps": 59.09669565217391,
+          "cost": 181.2645120772947,
+          "aoi_violation_pct": 14.536231884057974,
+          "degraded_pct": 23.333333333333332,
+          "switches_per_min": 19.65217391304348,
+          "p95_aoi_ms": 705.5555555555555,
+          "p99_aoi_ms": 1505.5555555555554,
+          "decision_p95_ms": 0.00425
+        }
+      },
+      "comparisons": {
+        "pulse_absolute": {
+          "fixed_20": {
+            "mean_cost_reduction": 8.287272141706937,
+            "relative_cost_reduction_pct": 4.5556809023838625,
+            "ci95_lower": 4.665520096618369,
+            "ci95_upper": 12.525381014492758
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 53.817513687600645,
+            "relative_cost_reduction_pct": 23.662190057776492,
+            "ci95_lower": 30.23472753623189,
+            "ci95_upper": 79.54861407407407
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 7.641059581320461,
+            "relative_cost_reduction_pct": 4.215419495936506,
+            "ci95_lower": 3.663137359098244,
+            "ci95_upper": 12.053232689210956
+          },
+          "reactive": {
+            "mean_cost_reduction": 60.682673107890515,
+            "relative_cost_reduction_pct": 25.898884611529585,
+            "ci95_lower": 48.11372988727859,
+            "ci95_upper": 74.17530322061192
+          },
+          "aimd": {
+            "mean_cost_reduction": 123.05375780998389,
+            "relative_cost_reduction_pct": 41.47732064862031,
+            "ci95_lower": 104.07259462157809,
+            "ci95_upper": 142.12130247987116
+          }
+        },
+        "pulse_advantage": {
+          "fixed_20": {
+            "mean_cost_reduction": 5.723554267310793,
+            "relative_cost_reduction_pct": 3.146353398740302,
+            "ci95_lower": 1.0880691787439627,
+            "ci95_upper": 10.346735136876013
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 51.253795813204505,
+            "relative_cost_reduction_pct": 22.534988605278755,
+            "ci95_lower": 27.46469323671496,
+            "ci95_upper": 77.85964872785829
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 5.077341706924317,
+            "relative_cost_reduction_pct": 2.801067704173248,
+            "ci95_lower": 0.9512361513687568,
+            "ci95_upper": 9.80851737520129
+          },
+          "reactive": {
+            "mean_cost_reduction": 58.11895523349437,
+            "relative_cost_reduction_pct": 24.804710113193785,
+            "ci95_lower": 45.778468260869566,
+            "ci95_upper": 71.57190339774556
+          },
+          "aimd": {
+            "mean_cost_reduction": 120.49003993558775,
+            "relative_cost_reduction_pct": 40.61317679619827,
+            "ci95_lower": 101.92867719806762,
+            "ci95_upper": 140.18557012882448
+          }
+        },
+        "pulse_risk_only": {
+          "fixed_20": {
+            "mean_cost_reduction": 5.32494685990338,
+            "relative_cost_reduction_pct": 2.927230854865368,
+            "ci95_lower": 0.6588955716586152,
+            "ci95_upper": 10.035050322061188
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 50.855188405797094,
+            "relative_cost_reduction_pct": 22.359731080613788,
+            "ci95_lower": 27.060432302737503,
+            "ci95_upper": 77.43751590982285
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 4.678734299516904,
+            "relative_cost_reduction_pct": 2.581163982899092,
+            "ci95_lower": 0.500947471819639,
+            "ci95_upper": 9.45546085346215
+          },
+          "reactive": {
+            "mean_cost_reduction": 57.72034782608694,
+            "relative_cost_reduction_pct": 24.634587626476836,
+            "ci95_lower": 45.50253130434782,
+            "ci95_upper": 71.02324534621575
+          },
+          "aimd": {
+            "mean_cost_reduction": 120.09143252818035,
+            "relative_cost_reduction_pct": 40.47881952386302,
+            "ci95_lower": 101.45068264090176,
+            "ci95_upper": 140.05217177133656
+          }
+        },
+        "pulse_switch_only": {
+          "fixed_20": {
+            "mean_cost_reduction": 6.483569082125608,
+            "relative_cost_reduction_pct": 3.564148895035843,
+            "ci95_lower": 1.9863487600644099,
+            "ci95_upper": 10.793429339774569
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 52.013810628019314,
+            "relative_cost_reduction_pct": 22.869147762077873,
+            "ci95_lower": 28.79177180354267,
+            "ci95_upper": 77.73843631239934
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 5.837356521739132,
+            "relative_cost_reduction_pct": 3.220352651957583,
+            "ci95_lower": 1.6648889371980629,
+            "ci95_upper": 10.40702803542673
+          },
+          "reactive": {
+            "mean_cost_reduction": 58.87897004830918,
+            "relative_cost_reduction_pct": 25.12907842104577,
+            "ci95_lower": 47.40409711755235,
+            "ci95_upper": 71.74878367149759
+          },
+          "aimd": {
+            "mean_cost_reduction": 121.25005475040257,
+            "relative_cost_reduction_pct": 40.86935246066236,
+            "ci95_lower": 102.86621178743958,
+            "ci95_upper": 140.66864138486315
+          }
+        },
+        "pulse_full": {
+          "fixed_20": {
+            "mean_cost_reduction": 6.3408985507246385,
+            "relative_cost_reduction_pct": 3.4857200219250726,
+            "ci95_lower": 1.8130342834138453,
+            "ci95_upper": 10.704391127214167
+          },
+          "fixed_30": {
+            "mean_cost_reduction": 51.87114009661835,
+            "relative_cost_reduction_pct": 22.806419163182543,
+            "ci95_lower": 28.63834729468599,
+            "ci95_upper": 77.43267397745572
+          },
+          "tuned_heuristic": {
+            "mean_cost_reduction": 5.694685990338162,
+            "relative_cost_reduction_pct": 3.1416441779347513,
+            "ci95_lower": 1.635422383252812,
+            "ci95_upper": 10.230218405797098
+          },
+          "reactive": {
+            "mean_cost_reduction": 58.73629951690821,
+            "relative_cost_reduction_pct": 25.068187767404826,
+            "ci95_lower": 47.00414829307568,
+            "ci95_upper": 71.77038647342995
+          },
+          "aimd": {
+            "mean_cost_reduction": 121.10738421900159,
+            "relative_cost_reduction_pct": 40.82126297941982,
+            "ci95_lower": 102.29441180354264,
+            "ci95_upper": 140.90133626409016
+          }
+        }
+      },
+      "ablation": {
+        "pulse_risk_only": {
+          "mean_cost_reduction": -0.39860740740741285,
+          "relative_cost_reduction_pct": -0.22624088154062733,
+          "ci95_lower": -1.0639088566827768,
+          "ci95_upper": 0.2534337520128742
+        },
+        "pulse_switch_only": {
+          "mean_cost_reduction": 0.7600148148148141,
+          "relative_cost_reduction_pct": 0.43136785341245654,
+          "ci95_lower": -0.5739014170692439,
+          "ci95_upper": 2.116764106280193
+        },
+        "pulse_full": {
+          "mean_cost_reduction": 0.6173442834138457,
+          "relative_cost_reduction_pct": 0.35039116759529126,
+          "ci95_lower": -1.1407568599033862,
+          "ci95_upper": 2.503230676328503
+        }
+      }
+    }
+  }
+}

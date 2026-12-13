@@ -1,0 +1,36 @@
+{
+  "scenario": "combined",
+  "seed": 63026,
+  "seconds": 120,
+  "players": {
+    "1": {
+      "policy": "pulse_risk",
+      "offered_packets": 3092,
+      "submitted_to_udp": 2684,
+      "queue_drops": 0,
+      "channel_drops": 408,
+      "host_drops": 0,
+      "pending_packets": 0,
+      "fallback_decisions": 4,
+      "actions": {
+        "30": 127,
+        "15": 22,
+        "20": 85,
+        "45": 1
+      }
+    },
+    "2": {
+      "policy": "fixed_60",
+      "offered_packets": 7200,
+      "submitted_to_udp": 5863,
+      "queue_drops": 517,
+      "channel_drops": 819,
+      "host_drops": 0,
+      "pending_packets": 1,
+      "fallback_decisions": 0,
+      "actions": {
+        "60": 235
+      }
+    }
+  }
+}

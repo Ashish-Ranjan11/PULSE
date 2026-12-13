@@ -1,0 +1,34 @@
+{
+  "features": [
+    "previous_rate",
+    "send_phase",
+    "feedback_age_ms",
+    "reported_aoi_ms",
+    "reported_silence_ms",
+    "w500_aoi_mean",
+    "w500_aoi_max",
+    "w500_aoi_change",
+    "w500_received",
+    "w500_stale",
+    "w2000_aoi_mean",
+    "w2000_aoi_max",
+    "w2000_aoi_change",
+    "w2000_received",
+    "w2000_stale",
+    "action_hz"
+  ],
+  "models": {
+    "absolute": {
+      "file": "absolute.txt",
+      "best_iteration": 0
+    },
+    "advantage": {
+      "file": "advantage.txt",
+      "best_iteration": 0
+    },
+    "quantile": {
+      "file": "quantile.txt",
+      "best_iteration": 0
+    }
+  }
+}

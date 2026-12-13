@@ -1,0 +1,41 @@
+{
+  "1": {
+    "observer": 1,
+    "policy": "pulse_risk",
+    "position_samples": 1173,
+    "unmatched_samples": 0,
+    "unique_sample_ticks": 1173,
+    "nominal_sample_ticks": 1175,
+    "mean_aoi_ms": 170.83925357582646,
+    "p95_aoi_ms": 777.7777777777777,
+    "hold_mae_m": 0.4271608111109856,
+    "dr_mae_m": 0.18399236686115267,
+    "dr_p95_m": 1.5386672718450303,
+    "decision_p95_ms": 2.3775287999999994,
+    "fallbacks": 4,
+    "actions": {
+      "30": 127,
+      "20": 85,
+      "15": 22,
+      "45": 1
+    }
+  },
+  "2": {
+    "observer": 2,
+    "policy": "fixed_60",
+    "position_samples": 1174,
+    "unmatched_samples": 0,
+    "unique_sample_ticks": 1174,
+    "nominal_sample_ticks": 1175,
+    "mean_aoi_ms": 317.2771152754117,
+    "p95_aoi_ms": 1750.0,
+    "hold_mae_m": 0.0,
+    "dr_mae_m": 0.0,
+    "dr_p95_m": 0.0,
+    "decision_p95_ms": 0.0076376,
+    "fallbacks": 0,
+    "actions": {
+      "60": 235
+    }
+  }
+}

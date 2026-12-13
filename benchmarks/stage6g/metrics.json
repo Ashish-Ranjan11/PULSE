@@ -1,0 +1,1995 @@
+{
+  "training": {
+    "features": [
+      "previous_rate",
+      "send_phase",
+      "feedback_age_ms",
+      "reported_aoi_ms",
+      "reported_silence_ms",
+      "w500_aoi_mean",
+      "w500_aoi_max",
+      "w500_aoi_change",
+      "w500_received",
+      "w500_stale",
+      "w2000_aoi_mean",
+      "w2000_aoi_max",
+      "w2000_aoi_change",
+      "w2000_received",
+      "w2000_stale",
+      "action_hz",
+      "wire_bytes",
+      "previous_wire_kbps"
+    ],
+    "wire_sizes": [
+      50,
+      63,
+      76,
+      89,
+      284
+    ],
+    "train_sessions": [
+      {
+        "seed": 3801603443,
+        "scenario": "iid",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 4213452319,
+        "scenario": "iid",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1636511425,
+        "scenario": "iid",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2776480009,
+        "scenario": "iid",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2695559428,
+        "scenario": "iid",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2198435169,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3642489767,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3144779785,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3075028727,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3477749670,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3484888046,
+        "scenario": "burst_loss",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2058538224,
+        "scenario": "burst_loss",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2121689244,
+        "scenario": "burst_loss",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3141165594,
+        "scenario": "burst_loss",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2395745582,
+        "scenario": "burst_loss",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2819935553,
+        "scenario": "combined",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1317609308,
+        "scenario": "combined",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 831696082,
+        "scenario": "combined",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 713191948,
+        "scenario": "combined",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1255458264,
+        "scenario": "combined",
+        "wire_bytes": 50,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3953614691,
+        "scenario": "iid",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2932961723,
+        "scenario": "iid",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 150175811,
+        "scenario": "iid",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3032626627,
+        "scenario": "iid",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3711724059,
+        "scenario": "iid",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1560585959,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3871487136,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2464255695,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3665366132,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3137139902,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3379433401,
+        "scenario": "burst_loss",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2254908579,
+        "scenario": "burst_loss",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3985640801,
+        "scenario": "burst_loss",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2425534234,
+        "scenario": "burst_loss",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2834836545,
+        "scenario": "burst_loss",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2024464179,
+        "scenario": "combined",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2279993592,
+        "scenario": "combined",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 209110185,
+        "scenario": "combined",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1313650240,
+        "scenario": "combined",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3370040847,
+        "scenario": "combined",
+        "wire_bytes": 63,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2223336635,
+        "scenario": "iid",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1763636593,
+        "scenario": "iid",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 486057290,
+        "scenario": "iid",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1137746306,
+        "scenario": "iid",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 67148823,
+        "scenario": "iid",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2409722813,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2848551055,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 461664559,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 313449422,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2519605358,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2939278591,
+        "scenario": "burst_loss",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1433774960,
+        "scenario": "burst_loss",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3422625586,
+        "scenario": "burst_loss",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1932997378,
+        "scenario": "burst_loss",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1619333871,
+        "scenario": "burst_loss",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3335499409,
+        "scenario": "combined",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3085725780,
+        "scenario": "combined",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3186782595,
+        "scenario": "combined",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2329617784,
+        "scenario": "combined",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2293202832,
+        "scenario": "combined",
+        "wire_bytes": 76,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2774464438,
+        "scenario": "iid",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3931977912,
+        "scenario": "iid",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1871258088,
+        "scenario": "iid",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 192098254,
+        "scenario": "iid",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1945828092,
+        "scenario": "iid",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2575130090,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2251455041,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3925890218,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1487331961,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2383183980,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 615198634,
+        "scenario": "burst_loss",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1881937732,
+        "scenario": "burst_loss",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 500857770,
+        "scenario": "burst_loss",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1521168206,
+        "scenario": "burst_loss",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1874266398,
+        "scenario": "burst_loss",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1255826659,
+        "scenario": "combined",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2521675896,
+        "scenario": "combined",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1792589156,
+        "scenario": "combined",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 4049361133,
+        "scenario": "combined",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 645317523,
+        "scenario": "combined",
+        "wire_bytes": 89,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3226501235,
+        "scenario": "iid",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1178099272,
+        "scenario": "iid",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1490296458,
+        "scenario": "iid",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1247053256,
+        "scenario": "iid",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1248753322,
+        "scenario": "iid",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 896072017,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2692310671,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1224935742,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1455988929,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 129740232,
+        "scenario": "capacity_collapse",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 495405442,
+        "scenario": "burst_loss",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3661094531,
+        "scenario": "burst_loss",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1223712929,
+        "scenario": "burst_loss",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3045008547,
+        "scenario": "burst_loss",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 2242376573,
+        "scenario": "burst_loss",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 1811250345,
+        "scenario": "combined",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3535226779,
+        "scenario": "combined",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 3673254190,
+        "scenario": "combined",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 4264136414,
+        "scenario": "combined",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      },
+      {
+        "seed": 4149580676,
+        "scenario": "combined",
+        "wire_bytes": 284,
+        "checkpoints": 115
+      }
+    ],
+    "training_rows": 69000,
+    "seconds": 60,
+    "seed": 6402715,
+    "rounds_requested": 240,
+    "tuning_seeds": [
+      3959402950,
+      493089766,
+      921055227,
+      3959395967
+    ],
+    "development_seeds": [
+      4185423537,
+      4239726561,
+      622444071,
+      430948005,
+      4274294190,
+      916385938,
+      3025814006,
+      823837574,
+      4110063629,
+      193062529,
+      237911683,
+      3060574463
+    ],
+    "target": "AoI advantage relative to 20 Hz",
+    "rounds_completed": 240
+  },
+  "tuned_baselines": {
+    "63": {
+      "low": 20,
+      "high": 45,
+      "threshold": 250,
+      "cost": 73.09138743961353
+    },
+    "284": {
+      "low": 15,
+      "high": 30,
+      "threshold": 100,
+      "cost": 110.63371497584541
+    }
+  },
+  "results": {
+    "63/iid": {
+      "summary": {
+        "fixed_15": {
+          "mean_aoi_ms": 84.26328502415458,
+          "p95_aoi_ms": 165.69444444444437,
+          "bandwidth_kbps": 7.555617391304349,
+          "cost": 86.15218937198067,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.8550724637681162,
+          "average_rate": 15.0
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 73.91304347826086,
+          "p95_aoi_ms": 143.05555555555557,
+          "bandwidth_kbps": 10.08,
+          "cost": 76.43304347826086,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.5507246376811594,
+          "average_rate": 20.0
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 64.63043478260867,
+          "p95_aoi_ms": 129.4444444444442,
+          "bandwidth_kbps": 15.12,
+          "cost": 68.41043478260869,
+          "queue_drops": 0.0,
+          "degraded_pct": 0.6521739130434782,
+          "average_rate": 30.0
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 57.91867954911433,
+          "p95_aoi_ms": 119.9999999999999,
+          "bandwidth_kbps": 22.675617391304346,
+          "cost": 63.58758389694041,
+          "queue_drops": 0.0,
+          "degraded_pct": 0.31884057971014496,
+          "average_rate": 45.0
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 55.16425120772948,
+          "p95_aoi_ms": 110.97222222222204,
+          "bandwidth_kbps": 30.24,
+          "cost": 62.72425120772948,
+          "queue_drops": 0.0,
+          "degraded_pct": 0.10144927536231885,
+          "average_rate": 60.0
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 50.58856682769726,
+          "p95_aoi_ms": 105.83333333333327,
+          "bandwidth_kbps": 45.36000000000001,
+          "cost": 61.928566827697246,
+          "queue_drops": 0.0,
+          "degraded_pct": 0.014492753623188406,
+          "average_rate": 90.0
+        },
+        "tuned_size_rule": {
+          "mean_aoi_ms": 57.97181964573267,
+          "p95_aoi_ms": 120.27777777777764,
+          "bandwidth_kbps": 22.64055652173913,
+          "cost": 63.631958776167465,
+          "queue_drops": 0.0,
+          "degraded_pct": 0.34782608695652173,
+          "average_rate": 44.92753623188406
+        },
+        "pulse_frozen": {
+          "mean_aoi_ms": 65.53945249597423,
+          "p95_aoi_ms": 135.46296296296273,
+          "bandwidth_kbps": 14.67735652173913,
+          "cost": 69.20879162640902,
+          "queue_drops": 0.0,
+          "degraded_pct": 0.9565217391304349,
+          "average_rate": 29.123188405797105
+        },
+        "pulse_byteaware": {
+          "mean_aoi_ms": 59.26972624798711,
+          "p95_aoi_ms": 127.49999999999982,
+          "bandwidth_kbps": 23.92977391304348,
+          "cost": 65.252169726248,
+          "queue_drops": 0.0,
+          "degraded_pct": 0.7681159420289854,
+          "average_rate": 47.48550724637682
+        },
+        "byteaware_advantage": {
+          "mean_aoi_ms": 57.51207729468599,
+          "p95_aoi_ms": 125.27777777777771,
+          "bandwidth_kbps": 27.269321739130437,
+          "cost": 64.3294077294686,
+          "queue_drops": 0.0,
+          "degraded_pct": 0.8405797101449276,
+          "average_rate": 54.1123188405797
+        },
+        "pulse_sizeaware": {
+          "mean_aoi_ms": 51.12640901771335,
+          "p95_aoi_ms": 106.94444444444444,
+          "bandwidth_kbps": 43.1840347826087,
+          "cost": 61.92241771336555,
+          "queue_drops": 0.0,
+          "degraded_pct": 0.043478260869565216,
+          "average_rate": 85.68478260869567
+        }
+      },
+      "comparisons": {
+        "fixed_15": {
+          "cost_gain_pct": 28.124382949802783,
+          "absolute_gain": 24.229771658615135,
+          "ci95_lower": 22.196739991948462,
+          "ci95_upper": 26.30516487922705
+        },
+        "fixed_20": {
+          "cost_gain_pct": 18.984754635634065,
+          "absolute_gain": 14.510625764895329,
+          "ci95_lower": 13.26620966988728,
+          "ci95_upper": 15.702354903381645
+        },
+        "fixed_30": {
+          "cost_gain_pct": 9.483958243885539,
+          "absolute_gain": 6.488017069243157,
+          "ci95_lower": 5.051545418679551,
+          "ci95_upper": 7.954966537842189
+        },
+        "fixed_45": {
+          "cost_gain_pct": 2.6186970498418276,
+          "absolute_gain": 1.6651661835748754,
+          "ci95_lower": 1.1277749275362265,
+          "ci95_upper": 2.242205201288243
+        },
+        "fixed_60": {
+          "cost_gain_pct": 1.278346857754313,
+          "absolute_gain": 0.8018334943639314,
+          "ci95_lower": 0.3193353623188428,
+          "ci95_upper": 1.2605154991948473
+        },
+        "fixed_90": {
+          "cost_gain_pct": 0.009929366440577255,
+          "absolute_gain": 0.006149114331719829,
+          "ci95_lower": -0.18765294685990572,
+          "ci95_upper": 0.2559762882447582
+        },
+        "tuned_size_rule": {
+          "cost_gain_pct": 2.68660763503357,
+          "absolute_gain": 1.7095410628019287,
+          "ci95_lower": 1.151829106280196,
+          "ci95_upper": 2.3268124476650494
+        },
+        "pulse_frozen": {
+          "cost_gain_pct": 10.528104510732579,
+          "absolute_gain": 7.286373913043479,
+          "ci95_lower": 5.649684066022548,
+          "ci95_upper": 9.138271561996774
+        },
+        "pulse_byteaware": {
+          "cost_gain_pct": 5.102898534794677,
+          "absolute_gain": 3.329752012882445,
+          "ci95_lower": 2.052415370370372,
+          "ci95_upper": 4.65649220611916
+        },
+        "byteaware_advantage": {
+          "cost_gain_pct": 3.7416635735641037,
+          "absolute_gain": 2.4069900161030575,
+          "ci95_lower": 0.802426779388081,
+          "ci95_upper": 4.081525064412243
+        }
+      }
+    },
+    "63/capacity_collapse": {
+      "summary": {
+        "fixed_15": {
+          "mean_aoi_ms": 85.44202898550726,
+          "p95_aoi_ms": 168.47222222222217,
+          "bandwidth_kbps": 7.555617391304349,
+          "cost": 87.33093333333333,
+          "queue_drops": 0.0,
+          "degraded_pct": 2.0144927536231885,
+          "average_rate": 15.0
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 76.54347826086955,
+          "p95_aoi_ms": 151.3888888888889,
+          "bandwidth_kbps": 10.08,
+          "cost": 79.06347826086956,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.855072463768116,
+          "average_rate": 20.0
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 68.04106280193236,
+          "p95_aoi_ms": 140.55555555555532,
+          "bandwidth_kbps": 15.12,
+          "cost": 71.82106280193237,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.2753623188405798,
+          "average_rate": 30.0
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 66.33091787439612,
+          "p95_aoi_ms": 148.7037037037036,
+          "bandwidth_kbps": 22.675617391304346,
+          "cost": 71.99982222222222,
+          "queue_drops": 0.0,
+          "degraded_pct": 2.086956521739131,
+          "average_rate": 45.0
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 70.33091787439612,
+          "p95_aoi_ms": 178.3333333333328,
+          "bandwidth_kbps": 30.24,
+          "cost": 77.89091787439612,
+          "queue_drops": 0.0,
+          "degraded_pct": 3.101449275362319,
+          "average_rate": 60.0
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 84.52254428341384,
+          "p95_aoi_ms": 351.66666666666634,
+          "bandwidth_kbps": 45.36000000000001,
+          "cost": 95.86254428341384,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.434782608695652,
+          "average_rate": 90.0
+        },
+        "tuned_size_rule": {
+          "mean_aoi_ms": 64.80917874396134,
+          "p95_aoi_ms": 147.49999999999994,
+          "bandwidth_kbps": 22.43968695652174,
+          "cost": 70.4191004830918,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.8695652173913044,
+          "average_rate": 44.528985507246375
+        },
+        "pulse_frozen": {
+          "mean_aoi_ms": 68.02012882447664,
+          "p95_aoi_ms": 146.99074074074068,
+          "bandwidth_kbps": 14.599930434782607,
+          "cost": 71.6701114331723,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.3043478260869565,
+          "average_rate": 28.971014492753625
+        },
+        "pulse_byteaware": {
+          "mean_aoi_ms": 61.95974235104671,
+          "p95_aoi_ms": 136.71296296296293,
+          "bandwidth_kbps": 24.296452173913043,
+          "cost": 68.03385539452496,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.2898550724637678,
+          "average_rate": 48.21376811594203
+        },
+        "byteaware_advantage": {
+          "mean_aoi_ms": 60.769726247987116,
+          "p95_aoi_ms": 137.2685185185184,
+          "bandwidth_kbps": 27.1743652173913,
+          "cost": 67.56331755233494,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.3333333333333337,
+          "average_rate": 53.92391304347826
+        },
+        "pulse_sizeaware": {
+          "mean_aoi_ms": 68.35185185185183,
+          "p95_aoi_ms": 189.9999999999998,
+          "bandwidth_kbps": 40.79186086956522,
+          "cost": 78.54981706924315,
+          "queue_drops": 0.0,
+          "degraded_pct": 3.2173913043478266,
+          "average_rate": 80.93840579710145
+        }
+      },
+      "comparisons": {
+        "fixed_15": {
+          "cost_gain_pct": 10.054989599817452,
+          "absolute_gain": 8.78111626409018,
+          "ci95_lower": 2.5151935265700476,
+          "ci95_upper": 14.58190381642512
+        },
+        "fixed_20": {
+          "cost_gain_pct": 0.649682006060485,
+          "absolute_gain": 0.5136611916264128,
+          "ci95_lower": -4.7732484702093405,
+          "ci95_upper": 5.309131771336557
+        },
+        "fixed_30": {
+          "cost_gain_pct": -9.368775683349737,
+          "absolute_gain": -6.728754267310784,
+          "ci95_lower": -11.994829283413843,
+          "ci95_upper": -1.8221332528180303
+        },
+        "fixed_45": {
+          "cost_gain_pct": -9.097237527621731,
+          "absolute_gain": -6.54999484702093,
+          "ci95_lower": -9.657131924315612,
+          "ci95_upper": -3.4904923590982273
+        },
+        "fixed_60": {
+          "cost_gain_pct": -0.8459255749297093,
+          "absolute_gain": -0.6588991948470131,
+          "ci95_lower": -2.999229516908204,
+          "ci95_upper": 2.0846239533011297
+        },
+        "fixed_90": {
+          "cost_gain_pct": 18.05994963265976,
+          "absolute_gain": 17.312727214170696,
+          "ci95_lower": 9.332157351046702,
+          "ci95_upper": 25.73693334138486
+        },
+        "tuned_size_rule": {
+          "cost_gain_pct": -11.54618069582359,
+          "absolute_gain": -8.130716586151362,
+          "ci95_lower": -12.00291628019323,
+          "ci95_upper": -4.471320217391303
+        },
+        "pulse_frozen": {
+          "cost_gain_pct": -9.599127863064265,
+          "absolute_gain": -6.879705636070848,
+          "ci95_lower": -12.039325933977448,
+          "ci95_upper": -1.9526190821255904
+        },
+        "pulse_byteaware": {
+          "cost_gain_pct": -15.456953914689452,
+          "absolute_gain": -10.515961674718186,
+          "ci95_lower": -15.18488159420289,
+          "ci95_upper": -6.224071682769723
+        },
+        "byteaware_advantage": {
+          "cost_gain_pct": -16.261042108238687,
+          "absolute_gain": -10.986499516908205,
+          "ci95_lower": -15.127259718196447,
+          "ci95_upper": -7.326547544283408
+        }
+      }
+    },
+    "63/burst_loss": {
+      "summary": {
+        "fixed_15": {
+          "mean_aoi_ms": 103.30676328502415,
+          "p95_aoi_ms": 287.77777777777743,
+          "bandwidth_kbps": 7.555617391304349,
+          "cost": 105.19566763285023,
+          "queue_drops": 0.0,
+          "degraded_pct": 6.043478260869565,
+          "average_rate": 15.0
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 93.34057971014494,
+          "p95_aoi_ms": 269.3055555555554,
+          "bandwidth_kbps": 10.08,
+          "cost": 95.86057971014492,
+          "queue_drops": 0.0,
+          "degraded_pct": 6.144927536231883,
+          "average_rate": 20.0
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 79.59178743961354,
+          "p95_aoi_ms": 217.49999999999986,
+          "bandwidth_kbps": 15.12,
+          "cost": 83.37178743961353,
+          "queue_drops": 0.0,
+          "degraded_pct": 3.7246376811594204,
+          "average_rate": 30.0
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 68.6658615136876,
+          "p95_aoi_ms": 169.53703703703673,
+          "bandwidth_kbps": 22.675617391304346,
+          "cost": 74.33476586151369,
+          "queue_drops": 0.0,
+          "degraded_pct": 2.4347826086956523,
+          "average_rate": 45.0
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 64.92512077294687,
+          "p95_aoi_ms": 151.38888888888889,
+          "bandwidth_kbps": 30.24,
+          "cost": 72.48512077294686,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.898550724637681,
+          "average_rate": 60.0
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 58.05072463768115,
+          "p95_aoi_ms": 133.24074074074062,
+          "bandwidth_kbps": 45.36000000000001,
+          "cost": 69.39072463768116,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.1014492753623188,
+          "average_rate": 90.0
+        },
+        "tuned_size_rule": {
+          "mean_aoi_ms": 70.71175523349434,
+          "p95_aoi_ms": 181.38888888888877,
+          "bandwidth_kbps": 22.248313043478262,
+          "cost": 76.27383349436393,
+          "queue_drops": 0.0,
+          "degraded_pct": 2.8840579710144927,
+          "average_rate": 44.14855072463769
+        },
+        "pulse_frozen": {
+          "mean_aoi_ms": 83.77455716586151,
+          "p95_aoi_ms": 232.73148148148107,
+          "bandwidth_kbps": 13.96006956521739,
+          "cost": 87.26457455716587,
+          "queue_drops": 0.0,
+          "degraded_pct": 4.55072463768116,
+          "average_rate": 27.702898550724637
+        },
+        "pulse_byteaware": {
+          "mean_aoi_ms": 72.44041867954911,
+          "p95_aoi_ms": 188.00925925925912,
+          "bandwidth_kbps": 24.336626086956517,
+          "cost": 78.52457520128824,
+          "queue_drops": 0.0,
+          "degraded_pct": 3.217391304347826,
+          "average_rate": 48.29347826086956
+        },
+        "byteaware_advantage": {
+          "mean_aoi_ms": 71.41062801932367,
+          "p95_aoi_ms": 184.2129629629627,
+          "bandwidth_kbps": 26.542539130434786,
+          "cost": 78.04626280193237,
+          "queue_drops": 0.0,
+          "degraded_pct": 3.2753623188405796,
+          "average_rate": 52.67028985507246
+        },
+        "pulse_sizeaware": {
+          "mean_aoi_ms": 59.005636070853456,
+          "p95_aoi_ms": 136.85185185185182,
+          "bandwidth_kbps": 42.38420869565218,
+          "cost": 69.60168824476649,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.1594202898550725,
+          "average_rate": 84.09782608695652
+        }
+      },
+      "comparisons": {
+        "fixed_15": {
+          "cost_gain_pct": 33.8359746071601,
+          "absolute_gain": 35.59397938808374,
+          "ci95_lower": 33.21058413043478,
+          "ci95_upper": 38.5382794605475
+        },
+        "fixed_20": {
+          "cost_gain_pct": 27.39279435277549,
+          "absolute_gain": 26.258891465378426,
+          "ci95_lower": 23.664097592592597,
+          "ci95_upper": 28.65117365539452
+        },
+        "fixed_30": {
+          "cost_gain_pct": 16.516497508009838,
+          "absolute_gain": 13.770099194847027,
+          "ci95_lower": 11.450961747181973,
+          "ci95_upper": 16.95052804347827
+        },
+        "fixed_45": {
+          "cost_gain_pct": 6.367246283609682,
+          "absolute_gain": 4.733077616747189,
+          "ci95_lower": 3.6640690257649027,
+          "ci95_upper": 6.002844597423519
+        },
+        "fixed_60": {
+          "cost_gain_pct": 3.9779647152861224,
+          "absolute_gain": 2.8834325281803577,
+          "ci95_lower": 1.2487270128824506,
+          "ci95_upper": 4.542288397745578
+        },
+        "fixed_90": {
+          "cost_gain_pct": -0.30402277564743,
+          "absolute_gain": -0.21096360708534334,
+          "ci95_lower": -0.8684617713365518,
+          "ci95_upper": 0.4352971497584601
+        },
+        "tuned_size_rule": {
+          "cost_gain_pct": 8.747620178406853,
+          "absolute_gain": 6.672145249597425,
+          "ci95_lower": 5.507642157809984,
+          "ci95_upper": 8.110820917874399
+        },
+        "pulse_frozen": {
+          "cost_gain_pct": 20.240614707665404,
+          "absolute_gain": 17.66288631239936,
+          "ci95_lower": 14.4410996215781,
+          "ci95_upper": 20.949398711755236
+        },
+        "pulse_byteaware": {
+          "cost_gain_pct": 11.363177621335742,
+          "absolute_gain": 8.922886956521742,
+          "ci95_lower": 6.046474927536232,
+          "ci95_upper": 12.146637093397754
+        },
+        "byteaware_advantage": {
+          "cost_gain_pct": 10.819960180023871,
+          "absolute_gain": 8.444574557165865,
+          "ci95_lower": 6.016321706924317,
+          "ci95_upper": 10.918275644122387
+        }
+      }
+    },
+    "63/combined": {
+      "summary": {
+        "fixed_15": {
+          "mean_aoi_ms": 126.31159420289855,
+          "p95_aoi_ms": 373.88888888888863,
+          "bandwidth_kbps": 7.555617391304349,
+          "cost": 128.20049855072463,
+          "queue_drops": 0.0,
+          "degraded_pct": 8.53623188405797,
+          "average_rate": 15.0
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 112.44927536231883,
+          "p95_aoi_ms": 324.7222222222219,
+          "bandwidth_kbps": 10.08,
+          "cost": 114.96927536231884,
+          "queue_drops": 0.0,
+          "degraded_pct": 8.304347826086955,
+          "average_rate": 20.0
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 101.3888888888889,
+          "p95_aoi_ms": 291.3888888888885,
+          "bandwidth_kbps": 15.12,
+          "cost": 105.16888888888889,
+          "queue_drops": 0.0,
+          "degraded_pct": 6.043478260869564,
+          "average_rate": 30.0
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 97.63526570048306,
+          "p95_aoi_ms": 299.35185185185134,
+          "bandwidth_kbps": 22.675617391304346,
+          "cost": 103.30417004830917,
+          "queue_drops": 0.0,
+          "degraded_pct": 6.391304347826087,
+          "average_rate": 45.0
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 101.70048309178743,
+          "p95_aoi_ms": 329.72222222222166,
+          "bandwidth_kbps": 30.24,
+          "cost": 109.26048309178744,
+          "queue_drops": 0.0,
+          "degraded_pct": 6.46376811594203,
+          "average_rate": 60.0
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 111.17149758454106,
+          "p95_aoi_ms": 433.33333333333303,
+          "bandwidth_kbps": 45.36000000000001,
+          "cost": 122.51149758454106,
+          "queue_drops": 0.0,
+          "degraded_pct": 7.130434782608696,
+          "average_rate": 90.0
+        },
+        "tuned_size_rule": {
+          "mean_aoi_ms": 94.69404186795491,
+          "p95_aoi_ms": 268.10185185185173,
+          "bandwidth_kbps": 22.00288695652174,
+          "cost": 100.19476360708533,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.826086956521738,
+          "average_rate": 43.65942028985507
+        },
+        "pulse_frozen": {
+          "mean_aoi_ms": 104.23993558776165,
+          "p95_aoi_ms": 298.5185185185182,
+          "bandwidth_kbps": 13.315095652173914,
+          "cost": 107.56870950080514,
+          "queue_drops": 0.0,
+          "degraded_pct": 6.6231884057971016,
+          "average_rate": 26.42391304347826
+        },
+        "pulse_byteaware": {
+          "mean_aoi_ms": 96.03140096618358,
+          "p95_aoi_ms": 262.91666666666634,
+          "bandwidth_kbps": 20.01537391304348,
+          "cost": 101.03524444444444,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.550724637681159,
+          "average_rate": 39.71739130434782
+        },
+        "byteaware_advantage": {
+          "mean_aoi_ms": 93.9549114331723,
+          "p95_aoi_ms": 258.0555555555554,
+          "bandwidth_kbps": 23.584278260869564,
+          "cost": 99.85098099838967,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.347826086956522,
+          "average_rate": 46.80072463768116
+        },
+        "pulse_sizeaware": {
+          "mean_aoi_ms": 98.84541062801931,
+          "p95_aoi_ms": 317.3148148148146,
+          "bandwidth_kbps": 38.39092173913043,
+          "cost": 108.44314106280194,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.652173913043478,
+          "average_rate": 76.17753623188405
+        }
+      },
+      "comparisons": {
+        "fixed_15": {
+          "cost_gain_pct": 15.411295362556938,
+          "absolute_gain": 19.7573574879227,
+          "ci95_lower": 10.251119726247989,
+          "ci95_upper": 28.17707969404186
+        },
+        "fixed_20": {
+          "cost_gain_pct": 5.676415963265121,
+          "absolute_gain": 6.526134299516902,
+          "ci95_lower": -1.2231991062801928,
+          "ci95_upper": 13.70349830917873
+        },
+        "fixed_30": {
+          "cost_gain_pct": -3.1133277231561243,
+          "absolute_gain": -3.274252173913039,
+          "ci95_lower": -12.460925885668265,
+          "ci95_upper": 4.949469524959741
+        },
+        "fixed_45": {
+          "cost_gain_pct": -4.9746017146157495,
+          "absolute_gain": -5.138971014492758,
+          "ci95_lower": -11.02022475845411,
+          "ci95_upper": 0.07135005636069978
+        },
+        "fixed_60": {
+          "cost_gain_pct": 0.7480673761060305,
+          "absolute_gain": 0.8173420289855073,
+          "ci95_lower": -3.927613792270534,
+          "ci95_upper": 5.433591320450877
+        },
+        "fixed_90": {
+          "cost_gain_pct": 11.483294873635051,
+          "absolute_gain": 14.068356521739133,
+          "ci95_lower": 4.237153011272147,
+          "ci95_upper": 26.108686231884047
+        },
+        "tuned_size_rule": {
+          "cost_gain_pct": -8.232343845894652,
+          "absolute_gain": -8.248377455716584,
+          "ci95_lower": -16.377144750402582,
+          "ci95_upper": -1.5355442753623174
+        },
+        "pulse_frozen": {
+          "cost_gain_pct": -0.8129051338951208,
+          "absolute_gain": -0.8744315619967734,
+          "ci95_lower": -8.751304186795483,
+          "ci95_upper": 6.473774597423512
+        },
+        "pulse_byteaware": {
+          "cost_gain_pct": -7.331992572582742,
+          "absolute_gain": -7.4078966183574835,
+          "ci95_lower": -16.035743083735905,
+          "ci95_upper": 0.310465531400968
+        },
+        "byteaware_advantage": {
+          "cost_gain_pct": -8.604983124352882,
+          "absolute_gain": -8.592160064412235,
+          "ci95_lower": -16.511446843800318,
+          "ci95_upper": -1.6458096698872788
+        }
+      }
+    },
+    "284/iid": {
+      "summary": {
+        "fixed_15": {
+          "mean_aoi_ms": 88.756038647343,
+          "p95_aoi_ms": 181.38888888888877,
+          "bandwidth_kbps": 34.060243478260865,
+          "cost": 97.27109951690822,
+          "queue_drops": 0.0,
+          "degraded_pct": 2.3043478260869565,
+          "average_rate": 15.0
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 81.09661835748791,
+          "p95_aoi_ms": 163.8888888888889,
+          "bandwidth_kbps": 45.44,
+          "cost": 92.45661835748793,
+          "queue_drops": 0.0,
+          "degraded_pct": 2.289855072463768,
+          "average_rate": 20.0
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 91.21497584541062,
+          "p95_aoi_ms": 314.722222222222,
+          "bandwidth_kbps": 68.15999999999998,
+          "cost": 108.25497584541064,
+          "queue_drops": 0.3333333333333333,
+          "degraded_pct": 5.115942028985507,
+          "average_rate": 30.0
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 147.59017713365537,
+          "p95_aoi_ms": 706.0185185185182,
+          "bandwidth_kbps": 102.22024347826088,
+          "cost": 173.1452380032206,
+          "queue_drops": 39.833333333333336,
+          "degraded_pct": 9.956521739130435,
+          "average_rate": 45.0
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 162.17391304347822,
+          "p95_aoi_ms": 860.8333333333329,
+          "bandwidth_kbps": 136.31999999999996,
+          "cost": 196.2539130434783,
+          "queue_drops": 121.0,
+          "degraded_pct": 10.347826086956523,
+          "average_rate": 60.0
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 168.07648953301126,
+          "p95_aoi_ms": 948.4259259259255,
+          "bandwidth_kbps": 204.48,
+          "cost": 219.19648953301126,
+          "queue_drops": 298.3333333333333,
+          "degraded_pct": 10.623188405797103,
+          "average_rate": 90.0
+        },
+        "tuned_size_rule": {
+          "mean_aoi_ms": 75.27777777777777,
+          "p95_aoi_ms": 171.66666666666652,
+          "bandwidth_kbps": 62.81256811594202,
+          "cost": 90.98091980676328,
+          "queue_drops": 0.0,
+          "degraded_pct": 2.1304347826086962,
+          "average_rate": 27.65217391304348
+        },
+        "pulse_frozen": {
+          "mean_aoi_ms": 71.37359098228663,
+          "p95_aoi_ms": 160.32407407407408,
+          "bandwidth_kbps": 65.01871304347826,
+          "cost": 87.6282692431562,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.7971014492753625,
+          "average_rate": 28.619565217391308
+        },
+        "pulse_byteaware": {
+          "mean_aoi_ms": 71.37359098228663,
+          "p95_aoi_ms": 160.32407407407408,
+          "bandwidth_kbps": 65.01871304347826,
+          "cost": 87.6282692431562,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.7971014492753625,
+          "average_rate": 28.619565217391308
+        },
+        "byteaware_advantage": {
+          "mean_aoi_ms": 71.0925925925926,
+          "p95_aoi_ms": 160.1851851851852,
+          "bandwidth_kbps": 63.88600579710144,
+          "cost": 87.06409404186796,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.8405797101449277,
+          "average_rate": 28.123188405797105
+        },
+        "pulse_sizeaware": {
+          "mean_aoi_ms": 72.04347826086956,
+          "p95_aoi_ms": 163.0555555555555,
+          "bandwidth_kbps": 61.91693913043478,
+          "cost": 87.52271304347828,
+          "queue_drops": 0.0,
+          "degraded_pct": 1.8840579710144931,
+          "average_rate": 27.257246376811594
+        }
+      },
+      "comparisons": {
+        "fixed_15": {
+          "cost_gain_pct": 10.021873425760372,
+          "absolute_gain": 9.748386473429951,
+          "ci95_lower": 7.2307893075684415,
+          "ci95_upper": 12.118475265700482
+        },
+        "fixed_20": {
+          "cost_gain_pct": 5.336454438483232,
+          "absolute_gain": 4.933905314009667,
+          "ci95_lower": 3.041476940418686,
+          "ci95_upper": 6.60628247987118
+        },
+        "fixed_30": {
+          "cost_gain_pct": 19.151325507234215,
+          "absolute_gain": 20.732262801932364,
+          "ci95_lower": 3.7080848631239993,
+          "ci95_upper": 49.86251188405793
+        },
+        "fixed_45": {
+          "cost_gain_pct": 49.45127336285721,
+          "absolute_gain": 85.62252495974235,
+          "ci95_lower": 38.24791964573269,
+          "ci95_upper": 145.8167478260869
+        },
+        "fixed_60": {
+          "cost_gain_pct": 55.4033284298956,
+          "absolute_gain": 108.7312,
+          "ci95_lower": 57.12176035426731,
+          "ci95_upper": 172.95297275362316
+        },
+        "fixed_90": {
+          "cost_gain_pct": 60.07111554115595,
+          "absolute_gain": 131.673776489533,
+          "ci95_lower": 76.31144380032207,
+          "ci95_upper": 197.7696429629629
+        },
+        "tuned_size_rule": {
+          "cost_gain_pct": 3.801024182465947,
+          "absolute_gain": 3.4582067632850233,
+          "ci95_lower": 1.25507768115942,
+          "ci95_upper": 5.474501674718191
+        },
+        "pulse_frozen": {
+          "cost_gain_pct": 0.12045907170097911,
+          "absolute_gain": 0.10555619967794054,
+          "ci95_lower": -1.8161791626408996,
+          "ci95_upper": 1.8097465378421878
+        },
+        "pulse_byteaware": {
+          "cost_gain_pct": 0.12045907170097911,
+          "absolute_gain": 0.10555619967794054,
+          "ci95_lower": -1.8161791626408996,
+          "ci95_upper": 1.8097465378421878
+        },
+        "byteaware_advantage": {
+          "cost_gain_pct": -0.5267602065551391,
+          "absolute_gain": -0.45861900161030417,
+          "ci95_lower": -2.0611385507246327,
+          "ci95_upper": 1.0776443156199695
+        }
+      }
+    },
+    "284/capacity_collapse": {
+      "summary": {
+        "fixed_15": {
+          "mean_aoi_ms": 111.81884057971013,
+          "p95_aoi_ms": 322.7777777777772,
+          "bandwidth_kbps": 34.060243478260865,
+          "cost": 120.33390144927534,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.797101449275363,
+          "average_rate": 15.0
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 117.97342995169082,
+          "p95_aoi_ms": 425.97222222222166,
+          "bandwidth_kbps": 45.44,
+          "cost": 129.33342995169082,
+          "queue_drops": 0.0,
+          "degraded_pct": 7.739130434782609,
+          "average_rate": 20.0
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 159.48550724637678,
+          "p95_aoi_ms": 765.5555555555552,
+          "bandwidth_kbps": 68.15999999999998,
+          "cost": 176.52550724637683,
+          "queue_drops": 9.5,
+          "degraded_pct": 12.289855072463771,
+          "average_rate": 30.0
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 242.9299516908213,
+          "p95_aoi_ms": 1245.3703703703695,
+          "bandwidth_kbps": 102.22024347826088,
+          "cost": 268.4850125603864,
+          "queue_drops": 96.5,
+          "degraded_pct": 20.014492753623188,
+          "average_rate": 45.0
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 283.7173913043478,
+          "p95_aoi_ms": 1428.0555555555547,
+          "bandwidth_kbps": 136.31999999999996,
+          "cost": 317.7973913043478,
+          "queue_drops": 245.33333333333334,
+          "degraded_pct": 22.52173913043478,
+          "average_rate": 60.0
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 333.76731078904993,
+          "p95_aoi_ms": 1577.4999999999989,
+          "bandwidth_kbps": 204.48,
+          "cost": 384.88731078904993,
+          "queue_drops": 637.5833333333334,
+          "degraded_pct": 28.82608695652173,
+          "average_rate": 90.0
+        },
+        "tuned_size_rule": {
+          "mean_aoi_ms": 109.11352657004831,
+          "p95_aoi_ms": 392.3611111111108,
+          "bandwidth_kbps": 59.67457391304348,
+          "cost": 124.03217004830917,
+          "queue_drops": 0.0,
+          "degraded_pct": 7.217391304347825,
+          "average_rate": 26.27173913043478
+        },
+        "pulse_frozen": {
+          "mean_aoi_ms": 113.69887278582928,
+          "p95_aoi_ms": 432.4074074074065,
+          "bandwidth_kbps": 61.82144927536231,
+          "cost": 129.15423510466988,
+          "queue_drops": 0.0,
+          "degraded_pct": 7.46376811594203,
+          "average_rate": 27.21376811594203
+        },
+        "pulse_byteaware": {
+          "mean_aoi_ms": 113.69887278582928,
+          "p95_aoi_ms": 432.4074074074065,
+          "bandwidth_kbps": 61.82144927536231,
+          "cost": 129.15423510466988,
+          "queue_drops": 0.0,
+          "degraded_pct": 7.46376811594203,
+          "average_rate": 27.21376811594203
+        },
+        "byteaware_advantage": {
+          "mean_aoi_ms": 115.26167471819646,
+          "p95_aoi_ms": 456.01851851851785,
+          "bandwidth_kbps": 62.30219130434782,
+          "cost": 130.8372225442834,
+          "queue_drops": 0.0,
+          "degraded_pct": 7.855072463768116,
+          "average_rate": 27.42391304347826
+        },
+        "pulse_sizeaware": {
+          "mean_aoi_ms": 121.3840579710145,
+          "p95_aoi_ms": 488.3796296296287,
+          "bandwidth_kbps": 60.2936115942029,
+          "cost": 136.4574608695652,
+          "queue_drops": 0.0,
+          "degraded_pct": 8.478260869565217,
+          "average_rate": 26.543478260869566
+        }
+      },
+      "comparisons": {
+        "fixed_15": {
+          "cost_gain_pct": -13.399016591418716,
+          "absolute_gain": -16.12355942028985,
+          "ci95_lower": -23.42745848631239,
+          "ci95_upper": -9.275205539452497
+        },
+        "fixed_20": {
+          "cost_gain_pct": -5.50826721330702,
+          "absolute_gain": -7.124030917874387,
+          "ci95_lower": -11.963945475040253,
+          "ci95_upper": -2.0926256038647213
+        },
+        "fixed_30": {
+          "cost_gain_pct": 22.69816243659823,
+          "absolute_gain": 40.068046376811594,
+          "ci95_lower": 14.376655523349436,
+          "ci95_upper": 77.99006904991946
+        },
+        "fixed_45": {
+          "cost_gain_pct": 49.17501741782559,
+          "absolute_gain": 132.02755169082124,
+          "ci95_lower": 83.20477906602255,
+          "ci95_upper": 195.78060573268917
+        },
+        "fixed_60": {
+          "cost_gain_pct": 57.061491187986874,
+          "absolute_gain": 181.3399304347826,
+          "ci95_lower": 126.16302338164255,
+          "ci95_upper": 249.37122489533007
+        },
+        "fixed_90": {
+          "cost_gain_pct": 64.54612634804289,
+          "absolute_gain": 248.4298499194847,
+          "ci95_lower": 187.87400834138484,
+          "ci95_upper": 322.9619936876005
+        },
+        "tuned_size_rule": {
+          "cost_gain_pct": -10.017796847718234,
+          "absolute_gain": -12.425290821256036,
+          "ci95_lower": -18.443696747181974,
+          "ci95_upper": -6.788407053140094
+        },
+        "pulse_frozen": {
+          "cost_gain_pct": -5.654654498148363,
+          "absolute_gain": -7.303225764895328,
+          "ci95_lower": -11.69513214170692,
+          "ci95_upper": -3.1357397101449305
+        },
+        "pulse_byteaware": {
+          "cost_gain_pct": -5.654654498148363,
+          "absolute_gain": -7.303225764895328,
+          "ci95_lower": -11.69513214170692,
+          "ci95_upper": -3.1357397101449305
+        },
+        "byteaware_advantage": {
+          "cost_gain_pct": -4.295595867895748,
+          "absolute_gain": -5.620238325281801,
+          "ci95_lower": -9.847306537842192,
+          "ci95_upper": -1.4996780676328476
+        }
+      }
+    },
+    "284/burst_loss": {
+      "summary": {
+        "fixed_15": {
+          "mean_aoi_ms": 108.243961352657,
+          "p95_aoi_ms": 307.2222222222219,
+          "bandwidth_kbps": 34.060243478260865,
+          "cost": 116.75902222222224,
+          "queue_drops": 0.0,
+          "degraded_pct": 6.6231884057971016,
+          "average_rate": 15.0
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 100.58212560386475,
+          "p95_aoi_ms": 301.3888888888889,
+          "bandwidth_kbps": 45.44,
+          "cost": 111.94212560386472,
+          "queue_drops": 0.0,
+          "degraded_pct": 6.956521739130435,
+          "average_rate": 20.0
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 105.88647342995169,
+          "p95_aoi_ms": 400.55555555555515,
+          "bandwidth_kbps": 68.15999999999998,
+          "cost": 122.92647342995171,
+          "queue_drops": 0.3333333333333333,
+          "degraded_pct": 7.91304347826087,
+          "average_rate": 30.0
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 158.25684380032206,
+          "p95_aoi_ms": 738.0555555555552,
+          "bandwidth_kbps": 102.22024347826088,
+          "cost": 183.81190466988724,
+          "queue_drops": 39.833333333333336,
+          "degraded_pct": 11.782608695652174,
+          "average_rate": 45.0
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 171.57487922705317,
+          "p95_aoi_ms": 883.8888888888882,
+          "bandwidth_kbps": 136.31999999999996,
+          "cost": 205.65487922705313,
+          "queue_drops": 121.0,
+          "degraded_pct": 11.797101449275361,
+          "average_rate": 60.0
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 175.92673107890496,
+          "p95_aoi_ms": 969.9999999999995,
+          "bandwidth_kbps": 204.48,
+          "cost": 227.04673107890497,
+          "queue_drops": 298.3333333333333,
+          "degraded_pct": 11.46376811594203,
+          "average_rate": 90.0
+        },
+        "tuned_size_rule": {
+          "mean_aoi_ms": 93.78502415458938,
+          "p95_aoi_ms": 276.5277777777774,
+          "bandwidth_kbps": 60.30019710144929,
+          "cost": 108.86007342995168,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.884057971014492,
+          "average_rate": 26.543478260869566
+        },
+        "pulse_frozen": {
+          "mean_aoi_ms": 88.7987117552335,
+          "p95_aoi_ms": 254.07407407407393,
+          "bandwidth_kbps": 62.42073043478262,
+          "cost": 104.40389436392913,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.115942028985507,
+          "average_rate": 27.47826086956522
+        },
+        "pulse_byteaware": {
+          "mean_aoi_ms": 88.7987117552335,
+          "p95_aoi_ms": 254.07407407407393,
+          "bandwidth_kbps": 62.42073043478262,
+          "cost": 104.40389436392913,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.115942028985507,
+          "average_rate": 27.47826086956522
+        },
+        "byteaware_advantage": {
+          "mean_aoi_ms": 87.8011272141707,
+          "p95_aoi_ms": 255.4166666666665,
+          "bandwidth_kbps": 62.223165217391305,
+          "cost": 103.35691851851851,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.086956521739131,
+          "average_rate": 27.39130434782609
+        },
+        "pulse_sizeaware": {
+          "mean_aoi_ms": 87.99838969404186,
+          "p95_aoi_ms": 253.9351851851851,
+          "bandwidth_kbps": 65.4632347826087,
+          "cost": 104.36419838969404,
+          "queue_drops": 0.0,
+          "degraded_pct": 5.231884057971015,
+          "average_rate": 28.818840579710145
+        }
+      },
+      "comparisons": {
+        "fixed_15": {
+          "cost_gain_pct": 10.615731098653484,
+          "absolute_gain": 12.39482383252818,
+          "ci95_lower": 8.555248341384857,
+          "ci95_upper": 15.774515201288242
+        },
+        "fixed_20": {
+          "cost_gain_pct": 6.769504485726038,
+          "absolute_gain": 7.577927214170697,
+          "ci95_lower": 5.182151433172311,
+          "ci95_upper": 9.936715780998394
+        },
+        "fixed_30": {
+          "cost_gain_pct": 15.100307136717094,
+          "absolute_gain": 18.562275040257642,
+          "ci95_lower": 1.9790681159420247,
+          "ci95_upper": 45.71882830917871
+        },
+        "fixed_45": {
+          "cost_gain_pct": 43.22228553307008,
+          "absolute_gain": 79.44770628019323,
+          "ci95_lower": 32.99397809983895,
+          "ci95_upper": 138.58762180354267
+        },
+        "fixed_60": {
+          "cost_gain_pct": 49.252748691427435,
+          "absolute_gain": 101.29068083735909,
+          "ci95_lower": 49.77361452495974,
+          "ci95_upper": 163.88084795491142
+        },
+        "fixed_90": {
+          "cost_gain_pct": 54.03404493261584,
+          "absolute_gain": 122.68253268921096,
+          "ci95_lower": 67.65327561996777,
+          "ci95_upper": 187.25556959742343
+        },
+        "tuned_size_rule": {
+          "cost_gain_pct": 4.129957750901772,
+          "absolute_gain": 4.49587504025765,
+          "ci95_lower": 2.041367697262481,
+          "ci95_upper": 7.3919223510466985
+        },
+        "pulse_frozen": {
+          "cost_gain_pct": 0.038021545534243764,
+          "absolute_gain": 0.03969597423510507,
+          "ci95_lower": -2.8814909178743924,
+          "ci95_upper": 3.1583055394524924
+        },
+        "pulse_byteaware": {
+          "cost_gain_pct": 0.038021545534243764,
+          "absolute_gain": 0.03969597423510507,
+          "ci95_lower": -2.8814909178743924,
+          "ci95_upper": 3.1583055394524924
+        },
+        "byteaware_advantage": {
+          "cost_gain_pct": -0.9745645338633497,
+          "absolute_gain": -1.0072798711755222,
+          "ci95_lower": -2.802461288244767,
+          "ci95_upper": 1.403199549114339
+        }
+      }
+    },
+    "284/combined": {
+      "summary": {
+        "fixed_15": {
+          "mean_aoi_ms": 158.97826086956522,
+          "p95_aoi_ms": 568.055555555555,
+          "bandwidth_kbps": 34.060243478260865,
+          "cost": 167.49332173913044,
+          "queue_drops": 0.0,
+          "degraded_pct": 11.884057971014492,
+          "average_rate": 15.0
+        },
+        "fixed_20": {
+          "mean_aoi_ms": 158.27777777777774,
+          "p95_aoi_ms": 609.305555555555,
+          "bandwidth_kbps": 45.44,
+          "cost": 169.63777777777779,
+          "queue_drops": 0.0,
+          "degraded_pct": 13.159420289855072,
+          "average_rate": 20.0
+        },
+        "fixed_30": {
+          "mean_aoi_ms": 197.24879227053142,
+          "p95_aoi_ms": 873.6111111111104,
+          "bandwidth_kbps": 68.15999999999998,
+          "cost": 214.28879227053142,
+          "queue_drops": 12.75,
+          "degraded_pct": 17.39130434782609,
+          "average_rate": 30.0
+        },
+        "fixed_45": {
+          "mean_aoi_ms": 273.4323671497584,
+          "p95_aoi_ms": 1306.5740740740728,
+          "bandwidth_kbps": 102.22024347826088,
+          "cost": 298.98742801932366,
+          "queue_drops": 98.66666666666667,
+          "degraded_pct": 23.434782608695652,
+          "average_rate": 45.0
+        },
+        "fixed_60": {
+          "mean_aoi_ms": 312.59178743961354,
+          "p95_aoi_ms": 1484.0277777777771,
+          "bandwidth_kbps": 136.31999999999996,
+          "cost": 346.6717874396135,
+          "queue_drops": 244.83333333333334,
+          "degraded_pct": 25.652173913043473,
+          "average_rate": 60.0
+        },
+        "fixed_90": {
+          "mean_aoi_ms": 355.0555555555555,
+          "p95_aoi_ms": 1599.6296296296289,
+          "bandwidth_kbps": 204.48,
+          "cost": 406.1755555555556,
+          "queue_drops": 636.75,
+          "degraded_pct": 29.768115942028984,
+          "average_rate": 90.0
+        },
+        "tuned_size_rule": {
+          "mean_aoi_ms": 150.06521739130434,
+          "p95_aoi_ms": 580.2777777777774,
+          "bandwidth_kbps": 55.05813333333334,
+          "cost": 163.82975072463768,
+          "queue_drops": 0.0,
+          "degraded_pct": 12.144927536231885,
+          "average_rate": 24.23913043478261
+        },
+        "pulse_frozen": {
+          "mean_aoi_ms": 151.73349436392914,
+          "p95_aoi_ms": 611.4814814814805,
+          "bandwidth_kbps": 59.246515942028985,
+          "cost": 166.54512334943638,
+          "queue_drops": 0.0,
+          "degraded_pct": 12.478260869565219,
+          "average_rate": 26.079710144927535
+        },
+        "pulse_byteaware": {
+          "mean_aoi_ms": 151.73349436392914,
+          "p95_aoi_ms": 611.4814814814805,
+          "bandwidth_kbps": 59.246515942028985,
+          "cost": 166.54512334943638,
+          "queue_drops": 0.0,
+          "degraded_pct": 12.478260869565219,
+          "average_rate": 26.079710144927535
+        },
+        "byteaware_advantage": {
+          "mean_aoi_ms": 152.4339774557166,
+          "p95_aoi_ms": 624.675925925925,
+          "bandwidth_kbps": 59.82274782608696,
+          "cost": 167.38966441223832,
+          "queue_drops": 0.0,
+          "degraded_pct": 12.594202898550725,
+          "average_rate": 26.33333333333334
+        },
+        "pulse_sizeaware": {
+          "mean_aoi_ms": 160.53462157809983,
+          "p95_aoi_ms": 674.212962962962,
+          "bandwidth_kbps": 62.14413913043478,
+          "cost": 176.07065636070854,
+          "queue_drops": 0.0,
+          "degraded_pct": 13.956521739130435,
+          "average_rate": 27.35869565217391
+        }
+      },
+      "comparisons": {
+        "fixed_15": {
+          "cost_gain_pct": -5.1210009644069485,
+          "absolute_gain": -8.577334621578103,
+          "ci95_lower": -18.269930885668284,
+          "ci95_upper": 0.6369525603864783
+        },
+        "fixed_20": {
+          "cost_gain_pct": -3.7921261803828314,
+          "absolute_gain": -6.432878582930761,
+          "ci95_lower": -14.274864766505639,
+          "ci95_upper": 0.7135620289854995
+        },
+        "fixed_30": {
+          "cost_gain_pct": 17.834873912385447,
+          "absolute_gain": 38.21813590982285,
+          "ci95_lower": 13.133609758454092,
+          "ci95_upper": 78.01627342995164
+        },
+        "fixed_45": {
+          "cost_gain_pct": 41.11101676511662,
+          "absolute_gain": 122.91677165861513,
+          "ci95_lower": 77.89583526570051,
+          "ci95_upper": 181.9165533011272
+        },
+        "fixed_60": {
+          "cost_gain_pct": 49.21113781392491,
+          "absolute_gain": 170.601131078905,
+          "ci95_lower": 118.50991136876006,
+          "ci95_upper": 234.66460521739128
+        },
+        "fixed_90": {
+          "cost_gain_pct": 56.6515872379656,
+          "absolute_gain": 230.104899194847,
+          "ci95_lower": 174.032105120773,
+          "ci95_upper": 299.3006011272141
+        },
+        "tuned_size_rule": {
+          "cost_gain_pct": -7.471723287087927,
+          "absolute_gain": -12.240905636070854,
+          "ci95_lower": -18.274914943639303,
+          "ci95_upper": -6.462631239935596
+        },
+        "pulse_frozen": {
+          "cost_gain_pct": -5.719490802073007,
+          "absolute_gain": -9.525533011272158,
+          "ci95_lower": -13.685234718196478,
+          "ci95_upper": -5.499843768115959
+        },
+        "pulse_byteaware": {
+          "cost_gain_pct": -5.719490802073007,
+          "absolute_gain": -9.525533011272158,
+          "ci95_lower": -13.685234718196478,
+          "ci95_upper": -5.499843768115959
+        },
+        "byteaware_advantage": {
+          "cost_gain_pct": -5.186097946341019,
+          "absolute_gain": -8.680991948470215,
+          "ci95_lower": -12.825807632850244,
+          "ci95_upper": -4.37509043478262
+        }
+      }
+    }
+  }
+}

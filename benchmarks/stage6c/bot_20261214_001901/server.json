@@ -1,0 +1,40 @@
+{
+  "scenario": "combined",
+  "encoding": "compact",
+  "seed": 63026,
+  "seconds": 60,
+  "players": {
+    "1": {
+      "policy": "fixed_60",
+      "offered_packets": 3600,
+      "offered_wire_bytes": 226800,
+      "offered_bandwidth_kbps": 30.24,
+      "submitted_to_udp": 3059,
+      "queue_drops": 0,
+      "channel_drops": 538,
+      "host_drops": 0,
+      "pending_packets": 3,
+      "fallback_decisions": 0,
+      "actions": {
+        "60": 115
+      }
+    },
+    "2": {
+      "policy": "pulse_risk",
+      "offered_packets": 1715,
+      "offered_wire_bytes": 108045,
+      "offered_bandwidth_kbps": 14.406,
+      "submitted_to_udp": 1481,
+      "queue_drops": 0,
+      "channel_drops": 232,
+      "host_drops": 0,
+      "pending_packets": 2,
+      "fallback_decisions": 4,
+      "actions": {
+        "30": 85,
+        "20": 26,
+        "15": 4
+      }
+    }
+  }
+}
