@@ -30,3 +30,10 @@ jobs:
 
       - name: Run benchmarks
         run: python scripts/run_benchmarks.py
+
+      - name: Test dynamic dataset generation
+        run: |
+          python -m scripts.generate_dynamic_data \
+            --sessions 10 \
+            --count 600 \
+            --output data/raw/ci_smoke.csv.gz

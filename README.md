@@ -78,3 +78,33 @@ interpreted as real network benchmarks.
 ## Author
 
 Ashish Ranjan
+
+## Stage 2: Dynamic Network Simulation
+
+The dynamic simulator extends the original independent
+packet impairment model with:
+
+- Markov network state transitions
+- Gilbert-Elliott-style burst packet loss
+- AR(1) correlated propagation delay
+- Finite-capacity fluid queue approximation
+- Session-specific capacity and delay variation
+- Reproducible simulation seeds
+- Compressed packet telemetry datasets
+- Session-level train/validation/test partitioning
+
+Generate the full dataset:
+
+    python -m scripts.generate_dynamic_data \
+        --sessions 200 \
+        --count 6000
+
+The dataset contains 1.2 million synthetic packet observations.
+
+Simulator-internal variables are retained for diagnostics,
+not automatically treated as observable ML input features.
+
+The queue implementation is a simplified approximation,
+not a packet-accurate physical network emulator.
+
+Real-world validation remains necessary.
