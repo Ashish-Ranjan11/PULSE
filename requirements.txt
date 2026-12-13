@@ -1,0 +1,4 @@
+# PULSE-Netcode Stage 1
+# Python 3.9+
+# Standard library only.
+# ML dependencies will be introduced in subsequent stages.

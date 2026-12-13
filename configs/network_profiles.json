@@ -1,0 +1,32 @@
+{
+    "lan": {
+        "delay": 5,
+        "jitter": 1,
+        "loss": 0.0
+    },
+    "stable": {
+        "delay": 20,
+        "jitter": 2,
+        "loss": 0.0
+    },
+    "broadband": {
+        "delay": 50,
+        "jitter": 10,
+        "loss": 0.01
+    },
+    "baseline": {
+        "delay": 80,
+        "jitter": 35,
+        "loss": 0.05
+    },
+    "unstable": {
+        "delay": 120,
+        "jitter": 60,
+        "loss": 0.08
+    },
+    "degraded": {
+        "delay": 250,
+        "jitter": 100,
+        "loss": 0.15
+    }
+}
