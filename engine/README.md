@@ -83,3 +83,19 @@ current analytical ranker. No production scheduling behavior was changed.
 ```sh
 python -m validation.run_delay_oracle --workers 4 --out validation/delay_oracle_reproduction.json
 ```
+
+### Motion-aware correction value
+
+[Motion-value notes](validation/motion_value_notes.md) compare a bounded
+acceleration estimator with Adaptive, frozen Learned and fixed-delay CV
+ranking (288 paired simulations). Conditional correction-value MAE improved
+in all twelve cells, but end-to-end gains did not meet the frozen benefit
+gate against both strong comparators on the new interacting motion family.
+Adaptive remains the default, and no new ML model was fitted. The audit
+captures contended candidates causally and evaluates labels only after each
+run. The source, results, and eight additional regression tests live in
+the engine repository.
+
+```sh
+python -m validation.run_motion_value --workers 4 --out validation/motion_value_reproduction.json
+```
