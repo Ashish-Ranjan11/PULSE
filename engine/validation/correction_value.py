@@ -39,10 +39,13 @@ class AnalyticalSession(ReplicationSession):
             self.delays[receiver].append(max(1., (self.tick+1-tick)/2))
         return accepted
 
+    def _rank_delays(self, peer):
+        delays = tuple(self.delays[self.peer_ids[id(peer)]]) if self.feedback else ()
+        return delays or (DEFAULT_DELAY,)
+
     def _candidates(self, peer, acks):
         rows = super()._candidates(peer, acks)
-        delays = tuple(self.delays[self.peer_ids[id(peer)]]) if self.feedback else ()
-        delays = delays or (DEFAULT_DELAY,)
+        delays = self._rank_delays(peer)
         ranked = []
         for priority, entity, change in rows:
             if priority[0] == 2:

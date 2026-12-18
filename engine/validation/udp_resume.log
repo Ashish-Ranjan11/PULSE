@@ -1,0 +1,918 @@
+{
+  "rate_kbps": 1141.2122602388263,
+  "increases": 66,
+  "decreases": 14,
+  "holds": 7,
+  "ack_batches": 865,
+  "ack_wire_bytes": 37693,
+  "ignored_acks": 0,
+  "late_acks": 0,
+  "timing": {
+    "100": {
+      "srtt_ms": 43.21890372634366,
+      "min_rtt_ms": 27.68407199999956,
+      "acked": 578,
+      "timeouts": 6,
+      "outstanding": 5
+    },
+    "101": {
+      "srtt_ms": 45.499328355197456,
+      "min_rtt_ms": 27.753104999987954,
+      "acked": 575,
+      "timeouts": 14,
+      "outstanding": 4
+    },
+    "102": {
+      "srtt_ms": 43.69127829680822,
+      "min_rtt_ms": 27.64082599998119,
+      "acked": 583,
+      "timeouts": 6,
+      "outstanding": 5
+    },
+    "103": {
+      "srtt_ms": 42.88442650200343,
+      "min_rtt_ms": 26.80538700002444,
+      "acked": 551,
+      "timeouts": 11,
+      "outstanding": 3
+    }
+  },
+  "replication": {
+    "tick": 1619,
+    "active_entities": 60,
+    "serialized_bytes": 677383,
+    "available_bytes": 682633.1345862513,
+    "discarded_budget_bytes": 4748.13458625179,
+    "token_bytes": 502,
+    "max_udp_payload_bytes": 710,
+    "receivers": {
+      "100": {
+        "packets": 589,
+        "entity_records": 5880,
+        "tombstones": 2,
+        "acked_packets": 578,
+        "unacked_packets": 11,
+        "expired_ack_history": 0,
+        "host_backpressure": 0,
+        "wire_bytes": 169382
+      },
+      "101": {
+        "packets": 593,
+        "entity_records": 5876,
+        "tombstones": 2,
+        "acked_packets": 575,
+        "unacked_packets": 18,
+        "expired_ack_history": 0,
+        "host_backpressure": 0,
+        "wire_bytes": 169434
+      },
+      "102": {
+        "packets": 594,
+        "entity_records": 5918,
+        "tombstones": 2,
+        "acked_packets": 583,
+        "unacked_packets": 11,
+        "expired_ack_history": 0,
+        "host_backpressure": 0,
+        "wire_bytes": 170522
+      },
+      "103": {
+        "packets": 565,
+        "entity_records": 5863,
+        "tombstones": 2,
+        "acked_packets": 551,
+        "unacked_packets": 14,
+        "expired_ack_history": 0,
+        "host_backpressure": 0,
+        "wire_bytes": 168045
+      }
+    }
+  },
+  "policy": "adaptive",
+  "seconds": 9,
+  "elapsed_seconds": 8.995597940999971,
+  "phases": [
+    {
+      "phase": "normal",
+      "forward_bytes": 336631,
+      "path_drops": 0,
+      "mean_pacing_kbps": 909.625,
+      "end_pacing_kbps": 781.875
+    },
+    {
+      "phase": "constrained",
+      "forward_bytes": 78606,
+      "path_drops": 37,
+      "mean_pacing_kbps": 209.61238087755112,
+      "end_pacing_kbps": 271.2122602388263
+    },
+    {
+      "phase": "recovery",
+      "forward_bytes": 262146,
+      "path_drops": 0,
+      "mean_pacing_kbps": 701.1011491277152,
+      "end_pacing_kbps": 1141.2122602388263
+    }
+  ],
+  "rate_history": [
+    {
+      "time_s": 0.100154,
+      "rate_kbps": 630.0,
+      "reason": "increase",
+      "acked": 8,
+      "timeouts": 0,
+      "excess_rtt_ms": 0.0,
+      "utilization": 0.9963752025893244
+    },
+    {
+      "time_s": 0.201951,
+      "rate_kbps": 660.0,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 11.867412166689443,
+      "utilization": 0.9834719124967118
+    },
+    {
+      "time_s": 0.305653,
+      "rate_kbps": 690.0,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 12.052460749998772,
+      "utilization": 1.0194708023730608
+    },
+    {
+      "time_s": 0.405659,
+      "rate_kbps": 720.0,
+      "reason": "increase",
+      "acked": 16,
+      "timeouts": 0,
+      "excess_rtt_ms": 12.97212174998208,
+      "utilization": 0.9980867290992993
+    },
+    {
+      "time_s": 0.505685,
+      "rate_kbps": 750.0,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 12.939778333333152,
+      "utilization": 1.0007389972620242
+    },
+    {
+      "time_s": 0.611217,
+      "rate_kbps": 780.0,
+      "reason": "increase",
+      "acked": 22,
+      "timeouts": 0,
+      "excess_rtt_ms": 12.995418249985846,
+      "utilization": 1.0003362091640435
+    },
+    {
+      "time_s": 0.716761,
+      "rate_kbps": 810.0,
+      "reason": "increase",
+      "acked": 16,
+      "timeouts": 0,
+      "excess_rtt_ms": 12.948482999988187,
+      "utilization": 0.9994676547138958
+    },
+    {
+      "time_s": 0.822336,
+      "rate_kbps": 840.0,
+      "reason": "increase",
+      "acked": 24,
+      "timeouts": 0,
+      "excess_rtt_ms": 14.055824499990877,
+      "utilization": 0.9973319867882706
+    },
+    {
+      "time_s": 0.927874,
+      "rate_kbps": 870.0,
+      "reason": "increase",
+      "acked": 26,
+      "timeouts": 0,
+      "excess_rtt_ms": 14.823843833312367,
+      "utilization": 1.001762919097618
+    },
+    {
+      "time_s": 1.033422,
+      "rate_kbps": 900.0,
+      "reason": "increase",
+      "acked": 23,
+      "timeouts": 0,
+      "excess_rtt_ms": 18.497395333345896,
+      "utilization": 1.0007519047116893
+    },
+    {
+      "time_s": 1.133441,
+      "rate_kbps": 930.0,
+      "reason": "increase",
+      "acked": 24,
+      "timeouts": 0,
+      "excess_rtt_ms": 19.488458999982566,
+      "utilization": 1.000881623671621
+    },
+    {
+      "time_s": 1.233449,
+      "rate_kbps": 960.0,
+      "reason": "increase",
+      "acked": 24,
+      "timeouts": 0,
+      "excess_rtt_ms": 25.022717666634737,
+      "utilization": 1.0000041211680253
+    },
+    {
+      "time_s": 1.338981,
+      "rate_kbps": 990.0,
+      "reason": "increase",
+      "acked": 35,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.223838428544695,
+      "utilization": 0.9985072470635504
+    },
+    {
+      "time_s": 1.439026,
+      "rate_kbps": 1020.0,
+      "reason": "increase",
+      "acked": 40,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.206712100000914,
+      "utilization": 1.0001178637936357
+    },
+    {
+      "time_s": 1.544557,
+      "rate_kbps": 1050.0,
+      "reason": "increase",
+      "acked": 49,
+      "timeouts": 0,
+      "excess_rtt_ms": 20.216624090933653,
+      "utilization": 0.9994623753795475
+    },
+    {
+      "time_s": 1.650168,
+      "rate_kbps": 1080.0,
+      "reason": "increase",
+      "acked": 47,
+      "timeouts": 0,
+      "excess_rtt_ms": 19.164268818201435,
+      "utilization": 0.9993217695057787
+    },
+    {
+      "time_s": 1.755651,
+      "rate_kbps": 1110.0,
+      "reason": "increase",
+      "acked": 59,
+      "timeouts": 0,
+      "excess_rtt_ms": 19.44071721424783,
+      "utilization": 1.0010398043776523
+    },
+    {
+      "time_s": 1.855655,
+      "rate_kbps": 1140.0,
+      "reason": "increase",
+      "acked": 61,
+      "timeouts": 0,
+      "excess_rtt_ms": 19.073049642839482,
+      "utilization": 0.987777859016322
+    },
+    {
+      "time_s": 1.961281,
+      "rate_kbps": 1170.0,
+      "reason": "increase",
+      "acked": 63,
+      "timeouts": 0,
+      "excess_rtt_ms": 20.887402642849956,
+      "utilization": 0.9805577383148866
+    },
+    {
+      "time_s": 2.066763,
+      "rate_kbps": 1200.0,
+      "reason": "increase",
+      "acked": 70,
+      "timeouts": 0,
+      "excess_rtt_ms": 25.00325704169626,
+      "utilization": 0.9729860417890992
+    },
+    {
+      "time_s": 2.166769,
+      "rate_kbps": 1230.0,
+      "reason": "increase",
+      "acked": 65,
+      "timeouts": 0,
+      "excess_rtt_ms": 27.962124000012523,
+      "utilization": 0.9454713387773773
+    },
+    {
+      "time_s": 2.272306,
+      "rate_kbps": 1230.0,
+      "reason": "hold",
+      "acked": 66,
+      "timeouts": 0,
+      "excess_rtt_ms": 32.15123428568388,
+      "utilization": 0.9304022608741443
+    },
+    {
+      "time_s": 2.372368,
+      "rate_kbps": 1230.0,
+      "reason": "hold",
+      "acked": 66,
+      "timeouts": 0,
+      "excess_rtt_ms": 33.668626714290085,
+      "utilization": 0.9349660556057194
+    },
+    {
+      "time_s": 2.477902,
+      "rate_kbps": 922.5,
+      "reason": "delay",
+      "acked": 67,
+      "timeouts": 0,
+      "excess_rtt_ms": 40.857146705909194,
+      "utilization": 0.9312942389900027
+    },
+    {
+      "time_s": 2.57792,
+      "rate_kbps": 691.875,
+      "reason": "delay",
+      "acked": 63,
+      "timeouts": 0,
+      "excess_rtt_ms": 42.87084464284265,
+      "utilization": 1.042286497170522
+    },
+    {
+      "time_s": 2.683427,
+      "rate_kbps": 691.875,
+      "reason": "hold",
+      "acked": 29,
+      "timeouts": 0,
+      "excess_rtt_ms": 31.865620000011017,
+      "utilization": 0.9983834486732385
+    },
+    {
+      "time_s": 2.783452,
+      "rate_kbps": 721.875,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.340840500049808,
+      "utilization": 1.0009761497911376
+    },
+    {
+      "time_s": 2.889148,
+      "rate_kbps": 751.875,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.35813350000626,
+      "utilization": 0.998376949137266
+    },
+    {
+      "time_s": 2.994563,
+      "rate_kbps": 781.875,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.342618500033495,
+      "utilization": 1.0014783281505781
+    },
+    {
+      "time_s": 3.094564,
+      "rate_kbps": 586.40625,
+      "reason": "delay",
+      "acked": 12,
+      "timeouts": 0,
+      "excess_rtt_ms": 41.64575050003805,
+      "utilization": 0.996058719626202
+    },
+    {
+      "time_s": 3.200116,
+      "rate_kbps": 439.8046875,
+      "reason": "delay",
+      "acked": 7,
+      "timeouts": 0,
+      "excess_rtt_ms": 111.33880050005018,
+      "utilization": 1.004519709464055
+    },
+    {
+      "time_s": 3.300131,
+      "rate_kbps": 329.853515625,
+      "reason": "timeout",
+      "acked": 5,
+      "timeouts": 2,
+      "excess_rtt_ms": 116.69076899997322,
+      "utilization": 1.0019345864518507
+    },
+    {
+      "time_s": 3.400149,
+      "rate_kbps": 247.39013671875,
+      "reason": "timeout",
+      "acked": 10,
+      "timeouts": 13,
+      "excess_rtt_ms": 116.66686099999879,
+      "utilization": 0.9963779336300109
+    },
+    {
+      "time_s": 3.500165,
+      "rate_kbps": 185.5426025390625,
+      "reason": "timeout",
+      "acked": 12,
+      "timeouts": 10,
+      "excess_rtt_ms": 105.57048500004385,
+      "utilization": 1.005214254364617
+    },
+    {
+      "time_s": 3.605656,
+      "rate_kbps": 139.15695190429688,
+      "reason": "timeout",
+      "acked": 14,
+      "timeouts": 9,
+      "excess_rtt_ms": 102.88901675001227,
+      "utilization": 1.0001499206712785
+    },
+    {
+      "time_s": 3.705673,
+      "rate_kbps": 104.36771392822266,
+      "reason": "timeout",
+      "acked": 22,
+      "timeouts": 3,
+      "excess_rtt_ms": 102.78081500004532,
+      "utilization": 0.9966955618442244
+    },
+    {
+      "time_s": 3.811215,
+      "rate_kbps": 78.27578544616699,
+      "reason": "delay",
+      "acked": 32,
+      "timeouts": 0,
+      "excess_rtt_ms": 61.2447325000384,
+      "utilization": 0.9964388533570404
+    },
+    {
+      "time_s": 3.911217,
+      "rate_kbps": 78.27578544616699,
+      "reason": "hold",
+      "acked": 12,
+      "timeouts": 0,
+      "excess_rtt_ms": 33.341178000029004,
+      "utilization": 0.9514907455310309
+    },
+    {
+      "time_s": 4.011257,
+      "rate_kbps": 78.27578544616699,
+      "reason": "hold",
+      "acked": 12,
+      "timeouts": 0,
+      "excess_rtt_ms": 33.482612666697754,
+      "utilization": 1.0022064248506621
+    },
+    {
+      "time_s": 4.116767,
+      "rate_kbps": 78.27578544616699,
+      "reason": "hold",
+      "acked": 14,
+      "timeouts": 0,
+      "excess_rtt_ms": 33.32321766669111,
+      "utilization": 1.0354942528679671
+    },
+    {
+      "time_s": 4.216768,
+      "rate_kbps": 78.27578544616699,
+      "reason": "hold",
+      "acked": 12,
+      "timeouts": 0,
+      "excess_rtt_ms": 33.35327033338823,
+      "utilization": 1.0025940424814377
+    },
+    {
+      "time_s": 4.316795,
+      "rate_kbps": 108.27578544616699,
+      "reason": "increase",
+      "acked": 12,
+      "timeouts": 0,
+      "excess_rtt_ms": 29.652728666709056,
+      "utilization": 1.0156276496831385
+    },
+    {
+      "time_s": 4.416798,
+      "rate_kbps": 138.275785446167,
+      "reason": "increase",
+      "acked": 19,
+      "timeouts": 0,
+      "excess_rtt_ms": 24.490080600060082,
+      "utilization": 0.9855966368773635
+    },
+    {
+      "time_s": 4.522337,
+      "rate_kbps": 168.275785446167,
+      "reason": "increase",
+      "acked": 16,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.36322825004322,
+      "utilization": 1.0125062190890746
+    },
+    {
+      "time_s": 4.622344,
+      "rate_kbps": 198.275785446167,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.373046750004733,
+      "utilization": 0.9906893423182364
+    },
+    {
+      "time_s": 4.722355,
+      "rate_kbps": 228.275785446167,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.350037999999017,
+      "utilization": 1.002133339428416
+    },
+    {
+      "time_s": 4.833385,
+      "rate_kbps": 258.275785446167,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.358245333350624,
+      "utilization": 0.9538529550527826
+    },
+    {
+      "time_s": 4.933426,
+      "rate_kbps": 288.275785446167,
+      "reason": "increase",
+      "acked": 16,
+      "timeouts": 0,
+      "excess_rtt_ms": 30.559908250054946,
+      "utilization": 1.0554925521974268
+    },
+    {
+      "time_s": 5.033432,
+      "rate_kbps": 216.20683908462524,
+      "reason": "delay",
+      "acked": 15,
+      "timeouts": 0,
+      "excess_rtt_ms": 44.56667000002312,
+      "utilization": 0.9945437509680477
+    },
+    {
+      "time_s": 5.133447,
+      "rate_kbps": 162.15512931346893,
+      "reason": "delay",
+      "acked": 12,
+      "timeouts": 0,
+      "excess_rtt_ms": 72.36469533336276,
+      "utilization": 1.0022278184006475
+    },
+    {
+      "time_s": 5.238996,
+      "rate_kbps": 121.6163469851017,
+      "reason": "delay",
+      "acked": 22,
+      "timeouts": 0,
+      "excess_rtt_ms": 77.94377475001113,
+      "utilization": 1.0035418810250236
+    },
+    {
+      "time_s": 5.344533,
+      "rate_kbps": 91.21226023882627,
+      "reason": "delay",
+      "acked": 26,
+      "timeouts": 0,
+      "excess_rtt_ms": 54.899712571454984,
+      "utilization": 0.9953999901534719
+    },
+    {
+      "time_s": 5.444572,
+      "rate_kbps": 121.21226023882627,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.242695833379383,
+      "utilization": 0.9942163452484631
+    },
+    {
+      "time_s": 5.550123,
+      "rate_kbps": 151.21226023882627,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 20.39443566667387,
+      "utilization": 1.014225321468992
+    },
+    {
+      "time_s": 5.650151,
+      "rate_kbps": 181.21226023882627,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.341537500025765,
+      "utilization": 0.9964650362231883
+    },
+    {
+      "time_s": 5.755651,
+      "rate_kbps": 211.21226023882627,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.38220933333916,
+      "utilization": 1.0030338087401212
+    },
+    {
+      "time_s": 5.855656,
+      "rate_kbps": 241.21226023882627,
+      "reason": "increase",
+      "acked": 16,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.36581399999693,
+      "utilization": 0.9976240754919456
+    },
+    {
+      "time_s": 5.955697,
+      "rate_kbps": 271.2122602388263,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 25.11804950000851,
+      "utilization": 0.997548363559838
+    },
+    {
+      "time_s": 6.061219,
+      "rate_kbps": 301.2122602388263,
+      "reason": "increase",
+      "acked": 17,
+      "timeouts": 0,
+      "excess_rtt_ms": 30.690044250007986,
+      "utilization": 0.9985000729846439
+    },
+    {
+      "time_s": 6.166769,
+      "rate_kbps": 331.2122602388263,
+      "reason": "increase",
+      "acked": 23,
+      "timeouts": 0,
+      "excess_rtt_ms": 23.827856857191623,
+      "utilization": 0.999466081675776
+    },
+    {
+      "time_s": 6.272332,
+      "rate_kbps": 361.2122602388263,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 16.960411750034154,
+      "utilization": 1.0003536637641426
+    },
+    {
+      "time_s": 6.377888,
+      "rate_kbps": 391.2122602388263,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 16.818719000042393,
+      "utilization": 1.0012539286011446
+    },
+    {
+      "time_s": 6.483432,
+      "rate_kbps": 421.2122602388263,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 16.78050750004445,
+      "utilization": 1.0020793729459998
+    },
+    {
+      "time_s": 6.583457,
+      "rate_kbps": 451.2122602388263,
+      "reason": "increase",
+      "acked": 16,
+      "timeouts": 0,
+      "excess_rtt_ms": 19.07064800002445,
+      "utilization": 0.9985836962136818
+    },
+    {
+      "time_s": 6.689001,
+      "rate_kbps": 481.2122602388263,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 16.787725750020854,
+      "utilization": 0.9990181379998718
+    },
+    {
+      "time_s": 6.794567,
+      "rate_kbps": 511.2122602388263,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 16.809704666703357,
+      "utilization": 0.9995367824092665
+    },
+    {
+      "time_s": 6.900123,
+      "rate_kbps": 541.2122602388263,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 16.784781250009928,
+      "utilization": 1.0002702097337453
+    },
+    {
+      "time_s": 7.000147,
+      "rate_kbps": 571.2122602388263,
+      "reason": "increase",
+      "acked": 16,
+      "timeouts": 0,
+      "excess_rtt_ms": 19.582084250032494,
+      "utilization": 0.9988455518881267
+    },
+    {
+      "time_s": 7.10566,
+      "rate_kbps": 601.2122602388263,
+      "reason": "increase",
+      "acked": 22,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.252152166724198,
+      "utilization": 1.0017541206686391
+    },
+    {
+      "time_s": 7.205667,
+      "rate_kbps": 631.2122602388263,
+      "reason": "increase",
+      "acked": 16,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.29405800002837,
+      "utilization": 0.9991102237855142
+    },
+    {
+      "time_s": 7.305669,
+      "rate_kbps": 661.2122602388263,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.343873250008528,
+      "utilization": 1.00236818310387
+    },
+    {
+      "time_s": 7.411232,
+      "rate_kbps": 691.2122602388263,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.37095075003026,
+      "utilization": 0.9996657043845468
+    },
+    {
+      "time_s": 7.516858,
+      "rate_kbps": 721.2122602388263,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.289127000021836,
+      "utilization": 0.9995358998157035
+    },
+    {
+      "time_s": 7.622274,
+      "rate_kbps": 751.2122602388263,
+      "reason": "increase",
+      "acked": 18,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.36616550000292,
+      "utilization": 0.9993250421741495
+    },
+    {
+      "time_s": 7.722674,
+      "rate_kbps": 781.2122602388263,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 23.26594266670175,
+      "utilization": 0.9967370299188482
+    },
+    {
+      "time_s": 7.827908,
+      "rate_kbps": 811.2122602388263,
+      "reason": "increase",
+      "acked": 20,
+      "timeouts": 0,
+      "excess_rtt_ms": 24.106436500043554,
+      "utilization": 0.9997819465479226
+    },
+    {
+      "time_s": 7.927921,
+      "rate_kbps": 841.2122602388263,
+      "reason": "increase",
+      "acked": 23,
+      "timeouts": 0,
+      "excess_rtt_ms": 25.125796333374712,
+      "utilization": 1.0033093514566394
+    },
+    {
+      "time_s": 8.033444,
+      "rate_kbps": 871.2122602388263,
+      "reason": "increase",
+      "acked": 32,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.165361750047907,
+      "utilization": 1.000636072124423
+    },
+    {
+      "time_s": 8.139006,
+      "rate_kbps": 901.2122602388263,
+      "reason": "increase",
+      "acked": 29,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.16776485721539,
+      "utilization": 0.9983565262992398
+    },
+    {
+      "time_s": 8.239226,
+      "rate_kbps": 931.2122602388263,
+      "reason": "increase",
+      "acked": 29,
+      "timeouts": 0,
+      "excess_rtt_ms": 23.632168625027816,
+      "utilization": 1.0000998191316968
+    },
+    {
+      "time_s": 8.34455,
+      "rate_kbps": 961.2122602388263,
+      "reason": "increase",
+      "acked": 33,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.82801312501448,
+      "utilization": 1.0005785791683168
+    },
+    {
+      "time_s": 8.450183,
+      "rate_kbps": 991.2122602388263,
+      "reason": "increase",
+      "acked": 40,
+      "timeouts": 0,
+      "excess_rtt_ms": 22.243767374966694,
+      "utilization": 0.9991327260882729
+    },
+    {
+      "time_s": 8.55565,
+      "rate_kbps": 1021.2122602388263,
+      "reason": "increase",
+      "acked": 40,
+      "timeouts": 0,
+      "excess_rtt_ms": 20.73824257143997,
+      "utilization": 1.0021831396588636
+    },
+    {
+      "time_s": 8.661233,
+      "rate_kbps": 1051.2122602388263,
+      "reason": "increase",
+      "acked": 40,
+      "timeouts": 0,
+      "excess_rtt_ms": 19.323044818189704,
+      "utilization": 0.999493603666827
+    },
+    {
+      "time_s": 8.766792,
+      "rate_kbps": 1081.2122602388263,
+      "reason": "increase",
+      "acked": 41,
+      "timeouts": 0,
+      "excess_rtt_ms": 18.162051636367817,
+      "utilization": 1.0000292417688963
+    },
+    {
+      "time_s": 8.872318,
+      "rate_kbps": 1111.2122602388263,
+      "reason": "increase",
+      "acked": 42,
+      "timeouts": 0,
+      "excess_rtt_ms": 18.43578681816573,
+      "utilization": 0.991867714649512
+    },
+    {
+      "time_s": 8.977875,
+      "rate_kbps": 1141.2122602388263,
+      "reason": "increase",
+      "acked": 45,
+      "timeouts": 0,
+      "excess_rtt_ms": 18.72514245456552,
+      "utilization": 0.9707989584779669
+    }
+  ],
+  "emulated_path_drops": 37,
+  "emulated_path_pending": 12,
+  "udp_data_submitted": 2292,
+  "forward_kbps": 602.1182222222222,
+  "reverse_ack_kbps": 33.50488888888889,
+  "unbatched_ack_estimate_kbps": 73.184,
+  "ack_batches_sent": 865,
+  "ack_ticks_sent": 2287,
+  "receiver_entity_counts": {
+    "100": 60,
+    "101": 60,
+    "102": 60,
+    "103": 60
+  },
+  "entity_lifecycle_verified": true
+}
+FEEDBACK PACING LOOPBACK COMPLETE

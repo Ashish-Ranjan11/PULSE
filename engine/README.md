@@ -71,3 +71,15 @@ python -m validation.run_factorial --workers 4 --out validation/factorial_reprod
 
 The historical arena at the repository root remains a separate implementation.
 No new network protocol, real-world performance or industry-first claim is made.
+
+### Latest delay-information diagnostic
+
+[Delay oracle notes](validation/delay_oracle_notes.md) document 128 additional
+paired simulations. A simulation-only perfect forward-delay ranker passed
+zero of eight predeclared benefit gates. This does not prove delay is
+irrelevant; it makes a new delay telemetry protocol a low priority for the
+current analytical ranker. No production scheduling behavior was changed.
+
+```sh
+python -m validation.run_delay_oracle --workers 4 --out validation/delay_oracle_reproduction.json
+```
