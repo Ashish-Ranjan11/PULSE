@@ -1,0 +1,92 @@
+3101 180 age BW 158.38 MAE 37.13 P95 172.28 coverage 100.0
+3101 180 adaptive BW 158.38 MAE 34.35 P95 171.35 coverage 100.0
+3101 180 learned BW 158.38 MAE 34.6 P95 169.82 coverage 100.0
+3101 360 age BW 316.8 MAE 15.87 P95 102.16 coverage 100.0
+3101 360 adaptive BW 316.8 MAE 14.7 P95 104.83 coverage 100.0
+3101 360 learned BW 316.78 MAE 14.2 P95 97.53 coverage 100.0
+3102 180 age BW 158.38 MAE 43.12 P95 192.88 coverage 100.0
+3102 180 adaptive BW 158.38 MAE 38.78 P95 174.66 coverage 100.0
+3102 180 learned BW 158.38 MAE 39.22 P95 176.92 coverage 100.0
+3102 360 age BW 316.8 MAE 17.11 P95 108.85 coverage 100.0
+3102 360 adaptive BW 316.79 MAE 17.46 P95 114.65 coverage 100.0
+3102 360 learned BW 316.79 MAE 16.21 P95 109.11 coverage 100.0
+3103 180 age BW 158.38 MAE 37.66 P95 166.31 coverage 100.0
+3103 180 adaptive BW 158.38 MAE 34.96 P95 162.12 coverage 100.0
+3103 180 learned BW 158.38 MAE 34.3 P95 157.79 coverage 100.0
+3103 360 age BW 316.8 MAE 16.28 P95 101.33 coverage 100.0
+3103 360 adaptive BW 316.78 MAE 14.76 P95 98.42 coverage 100.0
+3103 360 learned BW 316.78 MAE 15.23 P95 102.63 coverage 100.0
+3104 180 age BW 158.38 MAE 35.82 P95 172.02 coverage 100.0
+3104 180 adaptive BW 158.38 MAE 32.85 P95 162.17 coverage 100.0
+3104 180 learned BW 158.38 MAE 32.79 P95 163.89 coverage 100.0
+3104 360 age BW 316.8 MAE 15.24 P95 99.96 coverage 100.0
+3104 360 adaptive BW 316.78 MAE 13.28 P95 93.73 coverage 100.0
+3104 360 learned BW 316.79 MAE 12.8 P95 92.51 coverage 100.0
+[
+  {
+    "budget_kbps": 180,
+    "policy": "age",
+    "forward_kbps": 158.385,
+    "ack_kbps": 26.75525,
+    "mean_error_cm": 38.43282320089082,
+    "p95_error_cm": 175.87198194181474,
+    "worst_receiver_mean_cm": 41.04036438534368,
+    "coverage_pct": 100.0,
+    "penalized_mae_cm": 38.43282320089082
+  },
+  {
+    "budget_kbps": 180,
+    "policy": "adaptive",
+    "forward_kbps": 158.385,
+    "ack_kbps": 26.75525,
+    "mean_error_cm": 35.234455242119694,
+    "p95_error_cm": 167.57449662613078,
+    "worst_receiver_mean_cm": 36.75621347827191,
+    "coverage_pct": 100.0,
+    "penalized_mae_cm": 35.234455242119694
+  },
+  {
+    "budget_kbps": 180,
+    "policy": "learned",
+    "forward_kbps": 158.385,
+    "ack_kbps": 26.75525,
+    "mean_error_cm": 35.226458659672204,
+    "p95_error_cm": 167.10652221720468,
+    "worst_receiver_mean_cm": 36.550868528175386,
+    "coverage_pct": 100.0,
+    "penalized_mae_cm": 35.226458659672204
+  },
+  {
+    "budget_kbps": 360,
+    "policy": "age",
+    "forward_kbps": 316.795,
+    "ack_kbps": 27.87725,
+    "mean_error_cm": 16.126231244911427,
+    "p95_error_cm": 103.07479947881691,
+    "worst_receiver_mean_cm": 17.10967916363885,
+    "coverage_pct": 100.0,
+    "penalized_mae_cm": 16.126231244911427
+  },
+  {
+    "budget_kbps": 360,
+    "policy": "adaptive",
+    "forward_kbps": 316.78825,
+    "ack_kbps": 28.644750000000002,
+    "mean_error_cm": 15.050495640808954,
+    "p95_error_cm": 102.9094987502391,
+    "worst_receiver_mean_cm": 16.146576639749245,
+    "coverage_pct": 100.0,
+    "penalized_mae_cm": 15.050495640808956
+  },
+  {
+    "budget_kbps": 360,
+    "policy": "learned",
+    "forward_kbps": 316.78524999999996,
+    "ack_kbps": 28.69175,
+    "mean_error_cm": 14.610033717207084,
+    "p95_error_cm": 100.44383773306842,
+    "worst_receiver_mean_cm": 16.10133802621443,
+    "coverage_pct": 100.0,
+    "penalized_mae_cm": 14.610033717207084
+  }
+]

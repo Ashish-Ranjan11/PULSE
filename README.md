@@ -10,6 +10,10 @@ Experimental ML-driven netcode for adaptive state synchronization in real-time m
 
 > Research prototype: actual UDP loopback transport with synthetic impairments. The numbers below are measured development results, not production Internet latency or final held-out claims.
 
+## Maintained replication engine (research branch)
+
+The consolidated sparse replication engine and its reproducible later research live in [`engine/`](engine/README.md). It is a separate, standard-library runtime with Adaptive as the default and optional embedded learned prioritization. The original arena below remains a historical implementation, not the integrated engine. See the engine README for its scope, regression tests and experiment artifacts.
+
 ## Selected experimental results
 
 ![Measured multiplayer comparison](docs/assets/multiplayer.svg)

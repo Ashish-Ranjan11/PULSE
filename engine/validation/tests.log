@@ -1,0 +1,28 @@
+test_ack_only_submitted (test_feedback_pacing.PacingTests.test_ack_only_submitted) ... ok
+test_backpressure_no_flight (test_feedback_pacing.PacingTests.test_backpressure_no_flight) ... ok
+test_batch_bound (test_feedback_pacing.PacingTests.test_batch_bound) ... ok
+test_batch_codec (test_feedback_pacing.PacingTests.test_batch_codec) ... ok
+test_batch_delay_and_backpressure (test_feedback_pacing.PacingTests.test_batch_delay_and_backpressure) ... ok
+test_clock_and_stall_credit (test_feedback_pacing.PacingTests.test_clock_and_stall_credit) ... ok
+test_increase_under_load (test_feedback_pacing.PacingTests.test_increase_under_load) ... ok
+test_late_ack (test_feedback_pacing.PacingTests.test_late_ack) ... ok
+test_no_idle_growth (test_feedback_pacing.PacingTests.test_no_idle_growth) ... ok
+test_timeouts_reduce_rate (test_feedback_pacing.PacingTests.test_timeouts_reduce_rate) ... ok
+test_finite_prediction (test_learned.LearnedTests.test_finite_prediction) ... ok
+test_invalid_policy (test_learned.LearnedTests.test_invalid_policy) ... ok
+test_live_ranking_lifecycle_and_budget (test_learned.LearnedTests.test_live_ranking_lifecycle_and_budget) ... ok
+test_ack_reorder (test_replication.ReplicationTests.test_ack_reorder) ... ok
+test_backpressure (test_replication.ReplicationTests.test_backpressure) ... ok
+test_bounded_ack_history (test_replication.ReplicationTests.test_bounded_ack_history) ... ok
+test_budget_and_fairness (test_replication.ReplicationTests.test_budget_and_fairness) ... ok
+test_codec (test_replication.ReplicationTests.test_codec) ... ok
+test_loss_and_lifecycle (test_replication.ReplicationTests.test_loss_and_lifecycle) ... ok
+test_refresh (test_replication.ReplicationTests.test_refresh) ... ok
+test_reorder_independent_entities (test_replication.ReplicationTests.test_reorder_independent_entities) ... ok
+test_respawn_before_tombstone_ack (test_replication.ReplicationTests.test_respawn_before_tombstone_ack) ... ok
+test_stationary_suppression_and_velocity (test_replication.ReplicationTests.test_stationary_suppression_and_velocity) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.065s
+
+OK

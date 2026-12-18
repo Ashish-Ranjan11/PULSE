@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pulse-netcode"
+version = "0.1.0"
+description = "Information-aware sparse replication and feedback-driven pacing prototype"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pulse-netcode = "pulse_netcode.__main__:main"
+
+[tool.setuptools]
+packages = ["pulse_netcode"]
+
+[tool.setuptools.package-data]
+pulse_netcode = ["*.json"]

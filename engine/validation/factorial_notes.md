@@ -1,0 +1,21 @@
+# Investigation: separating motion from network uncertainty
+
+## Question and frozen protocol
+Does ACK-derived delay information improve ranking over a fixed-delay analytical ranker? Does the relative benefit of the frozen learned model change with motion, network path, or their interaction?
+
+Cross the two previously observed trajectory families and two previously observed path families independently. Eight fresh seeds (71301–71308), two forward budgets, four policies, 256 runs. Each matched group uses identical trajectories and per-tick per-receiver delay/loss schedules. Both path families include the same imposed 28% capacity interval; the path factor changes delay/loss/asymmetry jointly, not capacity or any single impairment separately. Same admission/retry/lifecycle protections. No fitting, production changes or promotion of experimental policies. Primary metric: penalized mean position error; secondary: P95, worst-receiver error, coverage and modeled bidirectional traffic. The existing missing-state penalty is 5 m. Descriptive 95% intervals resample the eight seed-level paired gains, not packets. No multiplicity adjustment. Pre-execution promotion rule: feedback must beat fixed and Adaptive in all eight aggregate cells, no reduced coverage or >1% mean total traffic increase.
+
+## Results and interpretation
+31 unit tests pass; two full-run instrumentation equivalence checks also pass. All 256 runs complete, all have 100% sampled state coverage. Feedback beats Adaptive in seven of eight aggregate cells but fixed delay in only four of eight. The promotion rule fails. The best improvement over Adaptive is on stop/go + original path at 180 kbps: 36.275 to 34.921 cm (3.73%), while the fixed-delay analytical ranker is still better (34.690 cm). Learned improves over Adaptive by 1.234 cm in that cell (all eight seeds), with a negative interaction between stop/go motion and asymmetric path at the lower budget. This is evidence that the model's relative benefit is workload-dependent, not proof of generalization or a causal effect of acceleration alone.
+
+Post-selection diagnostics compare the two delay forecasts on the SAME feedback-selected data packets scheduled for successful delivery. Trace values are never exposed to the ranker. Conditional delay Brier score is the mean squared error of the predicted arrival CDF at the six existing horizon offsets; lower is better. Delivered counts include scheduled arrivals beyond the measurement window. A drop is excluded from these conditional scores; loss probability remains unmodeled. Half-RTT can outperform a constant 50 ms estimate for some receivers while still being directionally biased: on asymmetric paths, receiver 100 is overestimated by 24.58 ms and receiver 103 underestimated by 42.98 ms. The estimator is not a reliable one-way measurement. The diagnostic itself does not establish whether better delay predictions would produce larger scheduling gains.
+
+## Decision
+Retain Adaptive as the product default. Do not retrain or promote based on these observed families. The next engineering investigation is whether receipt/ACK-hold telemetry and relative forward-delay variation can be observed without synchronized clocks. Absolute one-way delay cannot be identified from RTT alone on asymmetric paths. Test the new observable independently before incorporating it into the scheduler; include a simulation-only oracle-delay diagnostic to determine whether delay information is a meaningful bottleneck. If that is not useful, prioritize motion-aware counterfactual labels. Establish untouched workload families before any new model fitting.
+
+## Reproduction
+Apply the previous ranking-audit and correction-value patches to the archived consolidated core, then this patch. From that root:
+`python -m unittest discover -s tests -v`
+`python -m validation.run_factorial --workers 4`
+
+The JSON contains 256 raw runs, summaries, seed-paired contrasts, factorial effects and per-receiver delay diagnostics. No online congestion pacing is evaluated here, and no claims about real Internet performance are made. No GitHub changes were made. Local source-only checkpoint commits used for patch generation are not a public history.

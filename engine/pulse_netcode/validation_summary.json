@@ -1,0 +1,74 @@
+{
+  "method": "accelerated matched synthetic motion and per-tick per-receiver delay/loss; shared token budget; age baseline uses same wire, retry and lifecycle handling",
+  "seconds": 8,
+  "receivers": 4,
+  "entities": 48,
+  "summary": [
+    {
+      "budget_kbps": 180,
+      "policy": "age",
+      "forward_kbps": 158.385,
+      "ack_kbps": 26.75525,
+      "mean_error_cm": 38.43282320089082,
+      "p95_error_cm": 175.87198194181474,
+      "worst_receiver_mean_cm": 41.04036438534368,
+      "coverage_pct": 100.0,
+      "penalized_mae_cm": 38.43282320089082
+    },
+    {
+      "budget_kbps": 180,
+      "policy": "adaptive",
+      "forward_kbps": 158.385,
+      "ack_kbps": 26.75525,
+      "mean_error_cm": 35.234455242119694,
+      "p95_error_cm": 167.57449662613078,
+      "worst_receiver_mean_cm": 36.75621347827191,
+      "coverage_pct": 100.0,
+      "penalized_mae_cm": 35.234455242119694
+    },
+    {
+      "budget_kbps": 180,
+      "policy": "learned",
+      "forward_kbps": 158.385,
+      "ack_kbps": 26.75525,
+      "mean_error_cm": 35.226458659672204,
+      "p95_error_cm": 167.10652221720468,
+      "worst_receiver_mean_cm": 36.550868528175386,
+      "coverage_pct": 100.0,
+      "penalized_mae_cm": 35.226458659672204
+    },
+    {
+      "budget_kbps": 360,
+      "policy": "age",
+      "forward_kbps": 316.795,
+      "ack_kbps": 27.87725,
+      "mean_error_cm": 16.126231244911427,
+      "p95_error_cm": 103.07479947881691,
+      "worst_receiver_mean_cm": 17.10967916363885,
+      "coverage_pct": 100.0,
+      "penalized_mae_cm": 16.126231244911427
+    },
+    {
+      "budget_kbps": 360,
+      "policy": "adaptive",
+      "forward_kbps": 316.78825,
+      "ack_kbps": 28.644750000000002,
+      "mean_error_cm": 15.050495640808954,
+      "p95_error_cm": 102.9094987502391,
+      "worst_receiver_mean_cm": 16.146576639749245,
+      "coverage_pct": 100.0,
+      "penalized_mae_cm": 15.050495640808956
+    },
+    {
+      "budget_kbps": 360,
+      "policy": "learned",
+      "forward_kbps": 316.78524999999996,
+      "ack_kbps": 28.69175,
+      "mean_error_cm": 14.610033717207084,
+      "p95_error_cm": 100.44383773306842,
+      "worst_receiver_mean_cm": 16.10133802621443,
+      "coverage_pct": 100.0,
+      "penalized_mae_cm": 14.610033717207084
+    }
+  ]
+}
